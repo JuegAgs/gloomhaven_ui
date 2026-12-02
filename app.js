@@ -93,48 +93,50 @@ $.getJSON('./data/eventos.json')
         const containerEventos =
             $('#eventosContainer');
 
-        eventos.forEach(function(evento){
+        eventos
+    .filter(evento => evento.activo)
+    .forEach(function(evento){
 
-            const tarjetaEvento = `
+        const tarjetaEvento = `
 
-                <div class="event-item">
+            <div class="event-item">
 
-                    <h3>
-                        ${evento.titulo} - ${evento.tematica}
-                    </h3>
+                <h3>
+                    ${evento.titulo} - ${evento.tematica}
+                </h3>
 
-                    <p class="event-date">
-                        Fecha: ${evento.fecha}
-                    </p>
+                <p class="event-date">
+                    Fecha: ${evento.fecha}
+                </p>
 
-                    <p class="event-time">
-                        Horario: ${evento.horario}
-                    </p>
+                <p class="event-time">
+                    Horario: ${evento.horario}
+                </p>
 
-                    <p>
-                        <strong>Aportación:</strong>
-                        ${evento.aportacion}
-                        (${evento.descripcion})
-                    </p>
+                <p>
+                    <strong>Aportación:</strong>
+                    ${evento.aportacion}
+                    (${evento.descripcion})
+                </p>
 
-                    <a
-                        href="${evento.registro}"
-                        target="_blank"
-                        class="btn btn-register">
+                <a
+                    href="${evento.registro}"
+                    target="_blank"
+                    class="btn btn-register">
 
-                        Registrarme al Evento
+                    Registrarme al Evento
 
-                    </a>
+                </a>
 
-                </div>
+            </div>
 
-            `;
+        `;
 
-            containerEventos.append(
-                tarjetaEvento
-            );
+        containerEventos.append(
+            tarjetaEvento
+        );
 
-        });
+    });
 
     })
 
