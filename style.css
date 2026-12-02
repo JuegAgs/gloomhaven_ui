@@ -109,8 +109,8 @@ nav a.active {
     background: var(--card-bg);
     padding: 25px;
     margin-bottom: 20px;
-    border-radius: 8px;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
 }
 
 h2 {
@@ -140,9 +140,14 @@ h2 {
 .game-card {
     background: #fff;
     border-left: 5px solid var(--primary-color);
-    padding: 15px;
-    border-radius: 4px;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: all 0.25s ease;
+}
+
+.game-card:hover {
+    transform: translateY(-3px);
 }
 
 .game-meta {
@@ -280,14 +285,11 @@ footer {
 }
 
 .footer-juegags {
-
-    background: #002b5c;
-    color: white;
-
-    margin-top: 60px;
-
-    padding: 40px 20px;
-
+    background: linear-gradient(
+        135deg,
+        #003370,
+        #005cc8
+    );
 }
 
 .footer-content {
@@ -351,5 +353,229 @@ footer {
     font-size: 0.85rem;
 
     color: #c7d3e0;
+
+}
+
+/* ===================================================== */
+/* RESPONSIVE DESIGN - TABLETS Y MÓVILES */
+/* ===================================================== */
+
+@media (max-width: 1024px) {
+
+    .container {
+        padding: 0 15px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+}
+
+/* TABLETS */
+
+@media (max-width: 768px) {
+
+    body {
+        font-size: 15px;
+    }
+
+    header {
+        padding: 20px 15px;
+    }
+
+    .site-logo {
+        max-width: 220px;
+        width: 100%;
+        height: auto;
+    }
+
+    /* Navegación */
+
+    nav {
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        flex: 1 1 50%;
+        text-align: center;
+        padding: 12px;
+        font-size: 0.95rem;
+    }
+
+    /* Contenedor */
+
+    .container {
+        margin: 20px auto;
+        padding: 0 12px;
+    }
+
+    /* Tarjetas */
+
+    .card {
+        padding: 18px;
+        border-radius: 10px;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+    }
+
+    /* Ludoteca */
+
+    .grid-ludoteca {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .game-card {
+        padding: 14px;
+    }
+
+    /* Buscador */
+
+    .search-box {
+        font-size: 16px;
+    }
+
+    /* Eventos */
+
+    .event-item h3 {
+        font-size: 1.1rem;
+    }
+
+    /* FAQ */
+
+    .qa-question {
+        font-size: 0.95rem;
+    }
+
+    .qa-answer {
+        font-size: 0.9rem;
+    }
+
+    /* Modal */
+
+    .modal-card {
+        padding: 25px;
+    }
+
+}
+
+/* MÓVILES */
+
+@media (max-width: 480px) {
+
+    body {
+        font-size: 14px;
+    }
+
+    /* Logo */
+
+    .site-logo {
+        max-width: 180px;
+    }
+
+    /* Barra navegación */
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        width: 100%;
+        border-bottom: 1px solid rgba(255,255,255,0.15);
+        padding: 14px;
+    }
+
+    nav a.active {
+        border-bottom: none;
+    }
+
+    /* Banner cumpleaños */
+
+    .birthday-ticker {
+        padding: 12px;
+        font-size: 0.9rem;
+    }
+
+    /* Tarjetas */
+
+    .card {
+        padding: 15px;
+    }
+
+    h2 {
+        font-size: 1.25rem;
+    }
+
+    /* Ludoteca */
+
+    .game-card strong {
+        font-size: 1rem;
+    }
+
+    .game-meta {
+        font-size: 0.8rem;
+    }
+
+    /* Botones */
+
+    .btn {
+        display: block;
+        width: 100%;
+        text-align: center;
+        box-sizing: border-box;
+    }
+
+    /* Eventos */
+
+    .event-date,
+    .event-time {
+        font-size: 0.9rem;
+    }
+
+    /* Footer */
+
+    .footer-juegags {
+        padding: 30px 15px;
+    }
+
+    .footer-logo {
+        width: 120px;
+    }
+
+    .social-links {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .social-links img {
+        width: 36px;
+        height: 36px;
+    }
+
+}
+
+/* MÓVILES MUY PEQUEÑOS */
+
+@media (max-width: 360px) {
+
+    .site-logo {
+        max-width: 150px;
+    }
+
+    nav a {
+        font-size: 0.9rem;
+        padding: 12px;
+    }
+
+    h2 {
+        font-size: 1.15rem;
+    }
+
+    .card {
+        padding: 12px;
+    }
 
 }
