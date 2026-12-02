@@ -12,11 +12,11 @@ $(document).ready(function () {
     $('#searchGame').on('keyup', function () {
     const value = $(this).val().toLowerCase();
     $('#ludotecaContainer .game-card').each(function () {
-        const textoTarjeta =
+        const textoCompleto =
             $(this).text().toLowerCase();
         $(this).toggle(
-            textoTarjeta.includes(value)
-            );
+            textoCompleto.includes(value)
+         );
         });
     });
 
