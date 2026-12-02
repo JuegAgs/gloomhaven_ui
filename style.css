@@ -140,6 +140,7 @@ h2 {
 .game-card {
     background: #fff;
     border-left: 5px solid var(--primary-color);
+    min-height: 150px;
     padding: 18px;
     border-radius: 12px;
     box-shadow: 0 4px 15px rgba(0,0,0,0.05);
@@ -393,14 +394,25 @@ footer {
     /* Navegación */
 
     nav {
-        flex-wrap: wrap;
+
+        overflow-x: auto;
+
+        flex-wrap: nowrap;
+
+        justify-content: center;
+
+        -webkit-overflow-scrolling: touch;
+
     }
 
     nav a {
-        flex: 1 1 50%;
-        text-align: center;
-        padding: 12px;
-        font-size: 0.95rem;
+
+        flex: 0 0 auto;
+        white-space: nowrap;
+        width: auto;
+
+        margin: 0 2px;
+
     }
 
     /* Contenedor */
@@ -470,8 +482,6 @@ footer {
         font-size: 14px;
     }
 
-    /* Logo */
-
     .site-logo {
         max-width: 180px;
     }
@@ -479,27 +489,43 @@ footer {
     /* Barra navegación */
 
     nav {
-        flex-direction: column;
+
+        overflow-x: auto;
+
+        flex-wrap: nowrap;
+
+        justify-content: center;
+
+        -webkit-overflow-scrolling: touch;
+
+        scrollbar-width: none;
+
+    }
+
+    nav::-webkit-scrollbar {
+
+        display: none;
+
     }
 
     nav a {
-        width: 100%;
-        border-bottom: 1px solid rgba(255,255,255,0.15);
-        padding: 14px;
-    }
 
-    nav a.active {
-        border-bottom: none;
-    }
+        flex: 0 0 auto;
 
-    /* Banner cumpleaños */
+        white-space: nowrap;
+
+        width: auto;
+
+        padding: 14px 18px;
+
+        margin: 0 2px;
+
+    }
 
     .birthday-ticker {
         padding: 12px;
         font-size: 0.9rem;
     }
-
-    /* Tarjetas */
 
     .card {
         padding: 15px;
@@ -509,8 +535,6 @@ footer {
         font-size: 1.25rem;
     }
 
-    /* Ludoteca */
-
     .game-card strong {
         font-size: 1rem;
     }
@@ -519,8 +543,6 @@ footer {
         font-size: 0.8rem;
     }
 
-    /* Botones */
-
     .btn {
         display: block;
         width: 100%;
@@ -528,14 +550,10 @@ footer {
         box-sizing: border-box;
     }
 
-    /* Eventos */
-
     .event-date,
     .event-time {
         font-size: 0.9rem;
     }
-
-    /* Footer */
 
     .footer-juegags {
         padding: 30px 15px;
