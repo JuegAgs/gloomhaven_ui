@@ -1,38 +1,2202 @@
 [
-    {
-        "nombre": "King of Tokyo Duel",
-        "mecanicas": "Selección de Dados, Cartas, Duelo",
-        "busqueda": "dados cartas duelo",
-        "dueno": "Paco"
-    },
-    {
-        "nombre": "Catan",
-        "mecanicas": "Comercio, Gestión de Recursos",
-        "busqueda": "comercio recursos construccion",
-        "dueno": "Silvia"
-    },
-    {
-        "nombre": "Carcassonne",
-        "mecanicas": "Colocación de Losetas, Puntuación",
-        "busqueda": "losetas control areas",
-        "dueno": "Isa"
-    },
-    {
-        "nombre": "SETI",
-        "mecanicas": "Ciencia Ficción Espacial, Eurogame",
-        "busqueda": "sci-fi eurogame gestion",
-        "dueno": "Paco"
-    },
-    {
-        "nombre": "Sushi Go Party!",
-        "mecanicas": "Card Drafting, Familiar",
-        "busqueda": "drafting cartas familiar",
-        "dueno": "Juan"
-    },
-    {
-        "nombre": "Dune: Imperium",
-        "mecanicas": "Colocación de Trabajadores, Deck-building",
-        "busqueda": "trabajadores deckbuilding gestion",
-        "dueno": "Victor"
-    }
+  {
+    "nombre": "¿Sos un Robot?",
+    "jugadores": "2-8",
+    "duracion": "2-5 min",
+    "anio": 2025,
+    "busqueda": "¿sos un robot?",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "3 Ring Circus",
+    "jugadores": "1-4",
+    "duracion": "45-75 min",
+    "anio": 2023,
+    "busqueda": "3 ring circus",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "5 Towers",
+    "jugadores": "2-5",
+    "duracion": "15-30 min",
+    "anio": 2023,
+    "busqueda": "5 towers",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "5-Minute Dungeon",
+    "jugadores": "2-5",
+    "duracion": "5-30 min",
+    "anio": 2017,
+    "busqueda": "5-minute dungeon",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Acuarella",
+    "jugadores": "2-4",
+    "duracion": "35-60 min",
+    "anio": 2025,
+    "busqueda": "acuarella",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Agent Avenue",
+    "jugadores": "2-4",
+    "duracion": "10-20 min",
+    "anio": 2024,
+    "busqueda": "agent avenue",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Al chile",
+    "jugadores": "3-12",
+    "duracion": "10-180 min",
+    "anio": 2023,
+    "busqueda": "al chile",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Ark Nova",
+    "jugadores": "1-4",
+    "duracion": "90-150 min",
+    "anio": 2021,
+    "busqueda": "ark nova",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Azul",
+    "jugadores": "2-4",
+    "duracion": "30-45 min",
+    "anio": 2017,
+    "busqueda": "azul",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Azul Duel",
+    "jugadores": "2-2",
+    "duracion": "45-45 min",
+    "anio": 2025,
+    "busqueda": "azul duel",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Azul: Stained Glass of Sintra",
+    "jugadores": "2-4",
+    "duracion": "30-45 min",
+    "anio": 2018,
+    "busqueda": "azul: stained glass of sintra",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Azul: Summer Pavilion",
+    "jugadores": "2-4",
+    "duracion": "30-45 min",
+    "anio": 2019,
+    "busqueda": "azul: summer pavilion",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Bamboo",
+    "jugadores": "2-4",
+    "duracion": "90-110 min",
+    "anio": 2023,
+    "busqueda": "bamboo",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Barbecubes",
+    "jugadores": "2-6",
+    "duracion": "3-15 min",
+    "anio": 2025,
+    "busqueda": "barbecubes",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Bitoku",
+    "jugadores": "1-4",
+    "duracion": "120-120 min",
+    "anio": 2021,
+    "busqueda": "bitoku",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Blaster Magnets",
+    "jugadores": "2-8",
+    "duracion": "10-20 min",
+    "anio": 2024,
+    "busqueda": "blaster magnets",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Bomb Busters",
+    "jugadores": "2-5",
+    "duracion": "30-30 min",
+    "anio": 2024,
+    "busqueda": "bomb busters",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Bookshelf",
+    "jugadores": "1-6",
+    "duracion": "15-20 min",
+    "anio": 2026,
+    "busqueda": "bookshelf",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Buffet Boss",
+    "jugadores": "1-5",
+    "duracion": "15-25 min",
+    "anio": 2023,
+    "busqueda": "buffet boss",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Calcetos",
+    "jugadores": "2-7",
+    "duracion": "30-30 min",
+    "anio": 2025,
+    "busqueda": "calcetos",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Calico",
+    "jugadores": "1-4",
+    "duracion": "30-45 min",
+    "anio": 2020,
+    "busqueda": "calico",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Camel Up (Second Edition)",
+    "jugadores": "3-8",
+    "duracion": "30-45 min",
+    "anio": 2018,
+    "busqueda": "camel up (second edition)",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Can't Stop",
+    "jugadores": "2-4",
+    "duracion": "30-30 min",
+    "anio": 1980,
+    "busqueda": "can't stop",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Canvas",
+    "jugadores": "1-5",
+    "duracion": "30-30 min",
+    "anio": 2021,
+    "busqueda": "canvas",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Canvas: Finishing Touches",
+    "jugadores": "1-5",
+    "duracion": "30-30 min",
+    "anio": 2023,
+    "busqueda": "canvas: finishing touches",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Canvas: Reflections",
+    "jugadores": "1-5",
+    "duracion": "30-30 min",
+    "anio": 2022,
+    "busqueda": "canvas: reflections",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Carcassonne",
+    "jugadores": "2-5",
+    "duracion": "30-45 min",
+    "anio": 2000,
+    "busqueda": "carcassonne",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Casa Fantasma",
+    "jugadores": "2-8",
+    "duracion": "10-30 min",
+    "anio": 2024,
+    "busqueda": "casa fantasma",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Casting Shadows",
+    "jugadores": "2-4",
+    "duracion": "30-60 min",
+    "anio": 2023,
+    "busqueda": "casting shadows",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Castle Combo",
+    "jugadores": "2-5",
+    "duracion": "10-25 min",
+    "anio": 2024,
+    "busqueda": "castle combo",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Cat Between Us",
+    "jugadores": "2-6",
+    "duracion": "15-40 min",
+    "anio": 2024,
+    "busqueda": "cat between us",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Cat in the Box: Deluxe Edition",
+    "jugadores": "2-5",
+    "duracion": "20-40 min",
+    "anio": 2022,
+    "busqueda": "cat in the box: deluxe edition",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Catan Junior",
+    "jugadores": "2-4",
+    "duracion": "30-30 min",
+    "anio": 2014,
+    "busqueda": "catan junior",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Catan: Big Box",
+    "jugadores": "3-6",
+    "duracion": "75-75 min",
+    "anio": 2016,
+    "busqueda": "catan: big box",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Catfé",
+    "jugadores": "2-5",
+    "duracion": "5-20 min",
+    "anio": 2024,
+    "busqueda": "catfé",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Cereal Killer",
+    "jugadores": "2-3",
+    "duracion": "10-15 min",
+    "anio": 2025,
+    "busqueda": "cereal killer",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Chaos Ramen",
+    "jugadores": "2-6",
+    "duracion": "5-20 min",
+    "anio": 2025,
+    "busqueda": "chaos ramen",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Cheating Moth",
+    "jugadores": "3-5",
+    "duracion": "30-30 min",
+    "anio": 2011,
+    "busqueda": "cheating moth",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "COCO The Clown: The Cardgame",
+    "jugadores": "2-4",
+    "duracion": "30-30 min",
+    "anio": 2025,
+    "busqueda": "coco the clown: the cardgame",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Codenames",
+    "jugadores": "2-8",
+    "duracion": "15-15 min",
+    "anio": 2015,
+    "busqueda": "codenames",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Coffee Rush",
+    "jugadores": "2-4",
+    "duracion": "30-30 min",
+    "anio": 2023,
+    "busqueda": "coffee rush",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Coffee Rush: Grab & Go",
+    "jugadores": "2-6",
+    "duracion": "15-15 min",
+    "anio": 2025,
+    "busqueda": "coffee rush: grab & go",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Coffee Rush: Piece of Cake",
+    "jugadores": "2-4",
+    "duracion": "30-30 min",
+    "anio": 2024,
+    "busqueda": "coffee rush: piece of cake",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Command of Nature",
+    "jugadores": "2-4",
+    "duracion": "30-60 min",
+    "anio": 2024,
+    "busqueda": "command of nature",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Compostate Bien: El Juego",
+    "jugadores": "2-5",
+    "duracion": "30-90 min",
+    "anio": 2023,
+    "busqueda": "compostate bien: el juego",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Cortex Challenge: Print & Play Demo",
+    "jugadores": "2-6",
+    "duracion": "15-15 min",
+    "anio": 2020,
+    "busqueda": "cortex challenge: print & play demo",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Cosmic Cow Collectors",
+    "jugadores": "2-4",
+    "duracion": "10-20 min",
+    "anio": 2024,
+    "busqueda": "cosmic cow collectors",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "CuBirds",
+    "jugadores": "2-5",
+    "duracion": "20-20 min",
+    "anio": 2018,
+    "busqueda": "cubirds",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Daitoshi",
+    "jugadores": "1-4",
+    "duracion": "120-120 min",
+    "anio": 2024,
+    "busqueda": "daitoshi",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Der verzauberte Turm",
+    "jugadores": "2-4",
+    "duracion": "10-15 min",
+    "anio": 2016,
+    "busqueda": "der verzauberte turm",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Disney Villainous: Introduction to Evil",
+    "jugadores": "2-4",
+    "duracion": "50-50 min",
+    "anio": 2023,
+    "busqueda": "disney villainous: introduction to evil",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Dixit",
+    "jugadores": "3-8",
+    "duracion": "30-30 min",
+    "anio": 2008,
+    "busqueda": "dixit",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Dixit: Daydreams",
+    "jugadores": "3-6",
+    "duracion": "30-30 min",
+    "anio": 2014,
+    "busqueda": "dixit: daydreams",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Dixit: Disney Edition",
+    "jugadores": "3-6",
+    "duracion": "30-30 min",
+    "anio": 2023,
+    "busqueda": "dixit: disney edition",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Dixit: Memories",
+    "jugadores": "3-6",
+    "duracion": "30-30 min",
+    "anio": 2015,
+    "busqueda": "dixit: memories",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Dodos Riding Dinos: First Race",
+    "jugadores": "2-6",
+    "duracion": "15-20 min",
+    "anio": 2025,
+    "busqueda": "dodos riding dinos: first race",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Dominoes",
+    "jugadores": "2-10",
+    "duracion": "30-30 min",
+    "anio": 1500,
+    "busqueda": "dominoes",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Dungeon Busters",
+    "jugadores": "3-5",
+    "duracion": "20-20 min",
+    "anio": 2014,
+    "busqueda": "dungeon busters",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Everdell",
+    "jugadores": "1-4",
+    "duracion": "40-80 min",
+    "anio": 2018,
+    "busqueda": "everdell",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Everdell: Mistwood",
+    "jugadores": "1-4",
+    "duracion": "40-100 min",
+    "anio": 2022,
+    "busqueda": "everdell: mistwood",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "EXIT: The Game – The Haunted Roller Coaster",
+    "jugadores": "1-4",
+    "duracion": "45-90 min",
+    "anio": 2019,
+    "busqueda": "exit: the game – the haunted roller coaster",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Exploding Kittens",
+    "jugadores": "2-5",
+    "duracion": "15-15 min",
+    "anio": 2015,
+    "busqueda": "exploding kittens",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Exploding Kittens: Party Pack",
+    "jugadores": "2-10",
+    "duracion": "15-15 min",
+    "anio": 2017,
+    "busqueda": "exploding kittens: party pack",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Fierro Viejo",
+    "jugadores": "2-6",
+    "duracion": "45-150 min",
+    "anio": 2024,
+    "busqueda": "fierro viejo",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Finca",
+    "jugadores": "2-5",
+    "duracion": "45-45 min",
+    "anio": 2009,
+    "busqueda": "finca",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Fit to Print",
+    "jugadores": "1-6",
+    "duracion": "15-30 min",
+    "anio": 2023,
+    "busqueda": "fit to print",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Flamecraft",
+    "jugadores": "1-5",
+    "duracion": "60-60 min",
+    "anio": 2022,
+    "busqueda": "flamecraft",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Flamecraft Duals",
+    "jugadores": "1-2",
+    "duracion": "30-45 min",
+    "anio": 2025,
+    "busqueda": "flamecraft duals",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Flamencos",
+    "jugadores": "2-4",
+    "duracion": "15-15 min",
+    "anio": 2022,
+    "busqueda": "flamencos",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Flip 7",
+    "jugadores": "3-18",
+    "duracion": "20-20 min",
+    "anio": 2024,
+    "busqueda": "flip 7",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Floristry",
+    "jugadores": "2-2",
+    "duracion": "15-20 min",
+    "anio": 2025,
+    "busqueda": "floristry",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Flowers",
+    "jugadores": "1-4",
+    "duracion": "7-20 min",
+    "anio": 2024,
+    "busqueda": "flowers",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Forest Shuffle",
+    "jugadores": "2-5",
+    "duracion": "40-60 min",
+    "anio": 2023,
+    "busqueda": "forest shuffle",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Forest Shuffle: Alpine",
+    "jugadores": "2-5",
+    "duracion": "60-60 min",
+    "anio": 2024,
+    "busqueda": "forest shuffle: alpine",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Forest Shuffle: Dartmoor",
+    "jugadores": "2-5",
+    "duracion": "60-60 min",
+    "anio": 2025,
+    "busqueda": "forest shuffle: dartmoor",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Forest Shuffle: Exploration",
+    "jugadores": "1-5",
+    "duracion": "60-60 min",
+    "anio": 2025,
+    "busqueda": "forest shuffle: exploration",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Fruit Fight",
+    "jugadores": "2-5",
+    "duracion": "20-20 min",
+    "anio": 2021,
+    "busqueda": "fruit fight",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Ghost Blitz",
+    "jugadores": "2-8",
+    "duracion": "20-20 min",
+    "anio": 2010,
+    "busqueda": "ghost blitz",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Ghost Blitz Mini",
+    "jugadores": "2-8",
+    "duracion": "10-30 min",
+    "anio": 2024,
+    "busqueda": "ghost blitz mini",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Go PoP! Presto",
+    "jugadores": "2-4",
+    "duracion": "15-0 min",
+    "anio": 2021,
+    "busqueda": "go pop! presto",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Got Five!",
+    "jugadores": "2-4",
+    "duracion": "15-15 min",
+    "anio": 2026,
+    "busqueda": "got five!",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "GPS",
+    "jugadores": "2-5",
+    "duracion": "10-10 min",
+    "anio": 2020,
+    "busqueda": "gps",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Gruntz",
+    "jugadores": "2-2",
+    "duracion": "20-20 min",
+    "anio": 2026,
+    "busqueda": "gruntz",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Hanami",
+    "jugadores": "2-4",
+    "duracion": "45-45 min",
+    "anio": 2026,
+    "busqueda": "hanami",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Happy Little Dinosaurs",
+    "jugadores": "2-4",
+    "duracion": "30-60 min",
+    "anio": 2021,
+    "busqueda": "happy little dinosaurs",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Happy Salmon",
+    "jugadores": "3-8",
+    "duracion": "2-2 min",
+    "anio": 2016,
+    "busqueda": "happy salmon",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Harmonies",
+    "jugadores": "1-4",
+    "duracion": "30-45 min",
+    "anio": 2024,
+    "busqueda": "harmonies",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Herd Mentality",
+    "jugadores": "4-20",
+    "duracion": "20-30 min",
+    "anio": 2020,
+    "busqueda": "herd mentality",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Hibachi: Fired Up!",
+    "jugadores": "2-4",
+    "duracion": "25-25 min",
+    "anio": 2025,
+    "busqueda": "hibachi: fired up!",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "High Society",
+    "jugadores": "3-5",
+    "duracion": "15-30 min",
+    "anio": 1995,
+    "busqueda": "high society",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Hitodama",
+    "jugadores": "2-4",
+    "duracion": "40-90 min",
+    "anio": 2024,
+    "busqueda": "hitodama",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Hitster",
+    "jugadores": "2-10",
+    "duracion": "30-30 min",
+    "anio": 2022,
+    "busqueda": "hitster",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Hive Pocket",
+    "jugadores": "2-2",
+    "duracion": "20-20 min",
+    "anio": 2010,
+    "busqueda": "hive pocket",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Hokus Pokus Flipibus",
+    "jugadores": "2-3",
+    "duracion": "0-0 min",
+    "anio": 2019,
+    "busqueda": "hokus pokus flipibus",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Honey Buzz",
+    "jugadores": "1-4",
+    "duracion": "45-90 min",
+    "anio": 2020,
+    "busqueda": "honey buzz",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Honey Buzz: Honey Pot Mini Expansion",
+    "jugadores": "1-4",
+    "duracion": "45-90 min",
+    "anio": 2020,
+    "busqueda": "honey buzz: honey pot mini expansion",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Hummingbirds",
+    "jugadores": "2-4",
+    "duracion": "10-15 min",
+    "anio": 2026,
+    "busqueda": "hummingbirds",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Jardinero",
+    "jugadores": "2-5",
+    "duracion": "15-15 min",
+    "anio": 2022,
+    "busqueda": "jardinero",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Jungo",
+    "jugadores": "2-5",
+    "duracion": "15-15 min",
+    "anio": 2025,
+    "busqueda": "jungo",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Karak",
+    "jugadores": "2-5",
+    "duracion": "45-45 min",
+    "anio": 2017,
+    "busqueda": "karak",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "King of Tokyo: Godzilla",
+    "jugadores": "2-6",
+    "duracion": "30-30 min",
+    "anio": 2026,
+    "busqueda": "king of tokyo: godzilla",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "King of Tokyo: Monster Box",
+    "jugadores": "2-6",
+    "duracion": "30-30 min",
+    "anio": 2021,
+    "busqueda": "king of tokyo: monster box",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Kittin",
+    "jugadores": "2-8",
+    "duracion": "3-15 min",
+    "anio": 2020,
+    "busqueda": "kittin",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Kiwi Chow Down",
+    "jugadores": "1-4",
+    "duracion": "50-50 min",
+    "anio": 2023,
+    "busqueda": "kiwi chow down",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Knitting Circle",
+    "jugadores": "1-4",
+    "duracion": "30-45 min",
+    "anio": 2025,
+    "busqueda": "knitting circle",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Kyoto no Neko",
+    "jugadores": "2-4",
+    "duracion": "35-35 min",
+    "anio": 2024,
+    "busqueda": "kyoto no neko",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "La Cuenta",
+    "jugadores": "3-8",
+    "duracion": "5-15 min",
+    "anio": 2025,
+    "busqueda": "la cuenta",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Labyrinth",
+    "jugadores": "2-4",
+    "duracion": "20-20 min",
+    "anio": 1986,
+    "busqueda": "labyrinth",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Lost! in the Woods",
+    "jugadores": "2-8",
+    "duracion": "15-15 min",
+    "anio": 2025,
+    "busqueda": "lost! in the woods",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Lotería",
+    "jugadores": "2-10",
+    "duracion": "10-10 min",
+    "anio": 1887,
+    "busqueda": "lotería",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Love Letter",
+    "jugadores": "2-6",
+    "duracion": "20-20 min",
+    "anio": 2019,
+    "busqueda": "love letter",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "LUZ",
+    "jugadores": "3-5",
+    "duracion": "30-30 min",
+    "anio": 2024,
+    "busqueda": "luz",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Manda Huevos!",
+    "jugadores": "2-4",
+    "duracion": "10-15 min",
+    "anio": 2021,
+    "busqueda": "manda huevos!",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Maudit Mot Dit",
+    "jugadores": "3-6",
+    "duracion": "30-30 min",
+    "anio": 2022,
+    "busqueda": "maudit mot dit",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Mission Planets",
+    "jugadores": "2-6",
+    "duracion": "40-75 min",
+    "anio": 2024,
+    "busqueda": "mission planets",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Mountain Goats",
+    "jugadores": "2-4",
+    "duracion": "20-20 min",
+    "anio": 2010,
+    "busqueda": "mountain goats",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Ouch!",
+    "jugadores": "2-5",
+    "duracion": "10-15 min",
+    "anio": 2022,
+    "busqueda": "ouch!",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Panadero con el Pan",
+    "jugadores": "2-6",
+    "duracion": "15-30 min",
+    "anio": 2025,
+    "busqueda": "panadero con el pan",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Panda Royale",
+    "jugadores": "2-10",
+    "duracion": "20-30 min",
+    "anio": 2024,
+    "busqueda": "panda royale",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Panic Lab",
+    "jugadores": "2-10",
+    "duracion": "10-30 min",
+    "anio": 2012,
+    "busqueda": "panic lab",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Patchwork",
+    "jugadores": "2-2",
+    "duracion": "15-30 min",
+    "anio": 2014,
+    "busqueda": "patchwork",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Penguin Party",
+    "jugadores": "2-6",
+    "duracion": "15-15 min",
+    "anio": 2008,
+    "busqueda": "penguin party",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Pick-a-Dog",
+    "jugadores": "1-5",
+    "duracion": "15-15 min",
+    "anio": 2012,
+    "busqueda": "pick-a-dog",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Piles!",
+    "jugadores": "2-8",
+    "duracion": "10-10 min",
+    "anio": 2023,
+    "busqueda": "piles!",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Pim Pam Pum",
+    "jugadores": "2-5",
+    "duracion": "15-15 min",
+    "anio": 2023,
+    "busqueda": "pim pam pum",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Piñatas",
+    "jugadores": "2-5",
+    "duracion": "30-40 min",
+    "anio": 2025,
+    "busqueda": "piñatas",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Pit",
+    "jugadores": "3-8",
+    "duracion": "30-90 min",
+    "anio": 1903,
+    "busqueda": "pit",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Point City",
+    "jugadores": "1-4",
+    "duracion": "15-30 min",
+    "anio": 2023,
+    "busqueda": "point city",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Point Salad",
+    "jugadores": "2-6",
+    "duracion": "15-30 min",
+    "anio": 2019,
+    "busqueda": "point salad",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Polaris",
+    "jugadores": "2-4",
+    "duracion": "30-50 min",
+    "anio": 2025,
+    "busqueda": "polaris",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Potion Explosion: Collector's Edition",
+    "jugadores": "2-6",
+    "duracion": "30-45 min",
+    "anio": 2025,
+    "busqueda": "potion explosion: collector's edition",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Quacks: All-In Edition",
+    "jugadores": "2-5",
+    "duracion": "45-45 min",
+    "anio": 2025,
+    "busqueda": "quacks: all-in edition",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Quartz",
+    "jugadores": "3-5",
+    "duracion": "45-60 min",
+    "anio": 2015,
+    "busqueda": "quartz",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Ra",
+    "jugadores": "2-5",
+    "duracion": "45-60 min",
+    "anio": 1999,
+    "busqueda": "ra",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Railways",
+    "jugadores": "1-1",
+    "duracion": "30-60 min",
+    "anio": 2022,
+    "busqueda": "railways",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Ranking Top",
+    "jugadores": "3-5",
+    "duracion": "15-25 min",
+    "anio": 2024,
+    "busqueda": "ranking top",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Rebel Princess",
+    "jugadores": "3-6",
+    "duracion": "30-40 min",
+    "anio": 2023,
+    "busqueda": "rebel princess",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Regroup! Chicken Army",
+    "jugadores": "2-4",
+    "duracion": "10-20 min",
+    "anio": 2023,
+    "busqueda": "regroup! chicken army",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Risky Mixes",
+    "jugadores": "4-10",
+    "duracion": "15-20 min",
+    "anio": 2019,
+    "busqueda": "risky mixes",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "River Valley Glassworks",
+    "jugadores": "1-5",
+    "duracion": "25-45 min",
+    "anio": 2024,
+    "busqueda": "river valley glassworks",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Root",
+    "jugadores": "2-4",
+    "duracion": "60-90 min",
+    "anio": 2018,
+    "busqueda": "root",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Sagrada",
+    "jugadores": "1-4",
+    "duracion": "45-45 min",
+    "anio": 2017,
+    "busqueda": "sagrada",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Sand",
+    "jugadores": "1-4",
+    "duracion": "120-120 min",
+    "anio": 2024,
+    "busqueda": "sand",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Santa Cookie Elf Candy Snowman",
+    "jugadores": "3-8",
+    "duracion": "10-10 min",
+    "anio": 2019,
+    "busqueda": "santa cookie elf candy snowman",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Santorini",
+    "jugadores": "2-4",
+    "duracion": "20-20 min",
+    "anio": 2016,
+    "busqueda": "santorini",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "SCOUT",
+    "jugadores": "2-5",
+    "duracion": "20-20 min",
+    "anio": 2019,
+    "busqueda": "scout",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Scythe",
+    "jugadores": "1-5",
+    "duracion": "115-115 min",
+    "anio": 2016,
+    "busqueda": "scythe",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Sea Salt & Paper",
+    "jugadores": "2-4",
+    "duracion": "30-45 min",
+    "anio": 2022,
+    "busqueda": "sea salt & paper",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Sequence",
+    "jugadores": "2-12",
+    "duracion": "10-30 min",
+    "anio": 1982,
+    "busqueda": "sequence",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Sequoia",
+    "jugadores": "2-5",
+    "duracion": "10-10 min",
+    "anio": 2020,
+    "busqueda": "sequoia",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Shape Up",
+    "jugadores": "2-5",
+    "duracion": "10-10 min",
+    "anio": 2013,
+    "busqueda": "shape up",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Shiki",
+    "jugadores": "2-5",
+    "duracion": "15-15 min",
+    "anio": 2020,
+    "busqueda": "shiki",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Shiki: Invierno",
+    "jugadores": "2-5",
+    "duracion": "15-15 min",
+    "anio": 2025,
+    "busqueda": "shiki: invierno",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Skull King",
+    "jugadores": "2-8",
+    "duracion": "30-30 min",
+    "anio": 2013,
+    "busqueda": "skull king",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Sleeping Queens 2: The Rescue!",
+    "jugadores": "2-5",
+    "duracion": "20-20 min",
+    "anio": 2022,
+    "busqueda": "sleeping queens 2: the rescue!",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Sobresaltos",
+    "jugadores": "2-6",
+    "duracion": "15-15 min",
+    "anio": 2025,
+    "busqueda": "sobresaltos",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Splendor",
+    "jugadores": "2-4",
+    "duracion": "30-30 min",
+    "anio": 2014,
+    "busqueda": "splendor",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Splendor Duel",
+    "jugadores": "2-2",
+    "duracion": "30-30 min",
+    "anio": 2022,
+    "busqueda": "splendor duel",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Spooky Stairs",
+    "jugadores": "2-4",
+    "duracion": "10-15 min",
+    "anio": 2003,
+    "busqueda": "spooky stairs",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Spot it!",
+    "jugadores": "2-8",
+    "duracion": "15-15 min",
+    "anio": 2009,
+    "busqueda": "spot it!",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Spy Guy",
+    "jugadores": "1-4",
+    "duracion": "20-20 min",
+    "anio": 2022,
+    "busqueda": "spy guy",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Spy Guy: Pyramid",
+    "jugadores": "1-4",
+    "duracion": "20-20 min",
+    "anio": 2024,
+    "busqueda": "spy guy: pyramid",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Stickers",
+    "jugadores": "2-4",
+    "duracion": "15-30 min",
+    "anio": 2024,
+    "busqueda": "stickers",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Survive The Island",
+    "jugadores": "2-5",
+    "duracion": "45-45 min",
+    "anio": 2024,
+    "busqueda": "survive the island",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Sushi Go Party!",
+    "jugadores": "2-8",
+    "duracion": "20-20 min",
+    "anio": 2016,
+    "busqueda": "sushi go party!",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Sushi Go!: Spin Some for Dim Sum",
+    "jugadores": "2-6",
+    "duracion": "20-20 min",
+    "anio": 2023,
+    "busqueda": "sushi go!: spin some for dim sum",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Switchbacks",
+    "jugadores": "2-4",
+    "duracion": "15-15 min",
+    "anio": 2022,
+    "busqueda": "switchbacks",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Taco Cat Goat Cheese Pizza",
+    "jugadores": "2-8",
+    "duracion": "10-30 min",
+    "anio": 2018,
+    "busqueda": "taco cat goat cheese pizza",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Tea Witches",
+    "jugadores": "2-4",
+    "duracion": "60-120 min",
+    "anio": 2025,
+    "busqueda": "tea witches",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "TEN",
+    "jugadores": "1-5",
+    "duracion": "15-30 min",
+    "anio": 2021,
+    "busqueda": "ten",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "TETO",
+    "jugadores": "4-10",
+    "duracion": "20-30 min",
+    "anio": 2025,
+    "busqueda": "teto",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "That's Not a Hat",
+    "jugadores": "3-8",
+    "duracion": "15-15 min",
+    "anio": 2023,
+    "busqueda": "that's not a hat",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "The Castles of Burgundy",
+    "jugadores": "1-4",
+    "duracion": "70-120 min",
+    "anio": 2019,
+    "busqueda": "the castles of burgundy",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "The Color Monster",
+    "jugadores": "2-5",
+    "duracion": "25-25 min",
+    "anio": 2018,
+    "busqueda": "the color monster",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "The Curse of the Maldita Diamond",
+    "jugadores": "2-6",
+    "duracion": "20-20 min",
+    "anio": 2021,
+    "busqueda": "the curse of the maldita diamond",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "The Fuzzies",
+    "jugadores": "2-4",
+    "duracion": "5-15 min",
+    "anio": 2021,
+    "busqueda": "the fuzzies",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "The Magic Labyrinth",
+    "jugadores": "2-4",
+    "duracion": "20-30 min",
+    "anio": 2009,
+    "busqueda": "the magic labyrinth",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "The Mind",
+    "jugadores": "2-4",
+    "duracion": "20-20 min",
+    "anio": 2018,
+    "busqueda": "the mind",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "The Werewolves of Miller's Hollow",
+    "jugadores": "8-18",
+    "duracion": "30-30 min",
+    "anio": 2001,
+    "busqueda": "the werewolves of miller's hollow",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Thief's Market",
+    "jugadores": "3-5",
+    "duracion": "30-60 min",
+    "anio": 2025,
+    "busqueda": "thief's market",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Throw Throw Burrito",
+    "jugadores": "2-6",
+    "duracion": "15-15 min",
+    "anio": 2019,
+    "busqueda": "throw throw burrito",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Tinderblox: Storm Edition",
+    "jugadores": "2-6",
+    "duracion": "3-15 min",
+    "anio": 2024,
+    "busqueda": "tinderblox: storm edition",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Top Ten",
+    "jugadores": "4-9",
+    "duracion": "30-30 min",
+    "anio": 2020,
+    "busqueda": "top ten",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Trio",
+    "jugadores": "3-6",
+    "duracion": "15-15 min",
+    "anio": 2021,
+    "busqueda": "trio",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Triplets",
+    "jugadores": "2-6",
+    "duracion": "15-15 min",
+    "anio": 2023,
+    "busqueda": "triplets",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Ubongo",
+    "jugadores": "1-4",
+    "duracion": "25-25 min",
+    "anio": 2003,
+    "busqueda": "ubongo",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Unanimo",
+    "jugadores": "3-8",
+    "duracion": "30-30 min",
+    "anio": 1990,
+    "busqueda": "unanimo",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "UNO",
+    "jugadores": "2-10",
+    "duracion": "30-30 min",
+    "anio": 1971,
+    "busqueda": "uno",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "UNO: Harry Potter",
+    "jugadores": "2-10",
+    "duracion": "30-30 min",
+    "anio": 2000,
+    "busqueda": "uno: harry potter",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "UNO: Super Mario",
+    "jugadores": "2-10",
+    "duracion": "0-0 min",
+    "anio": 2016,
+    "busqueda": "uno: super mario",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Virus!",
+    "jugadores": "2-6",
+    "duracion": "20-20 min",
+    "anio": 2015,
+    "busqueda": "virus!",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Wandering Towers",
+    "jugadores": "1-6",
+    "duracion": "30-30 min",
+    "anio": 2022,
+    "busqueda": "wandering towers",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Wandering Towers: The Magic Tower",
+    "jugadores": "2-6",
+    "duracion": "30-30 min",
+    "anio": 2025,
+    "busqueda": "wandering towers: the magic tower",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Welcome to Everdell",
+    "jugadores": "1-4",
+    "duracion": "30-30 min",
+    "anio": 2022,
+    "busqueda": "welcome to everdell",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Windmill Valley",
+    "jugadores": "1-4",
+    "duracion": "45-90 min",
+    "anio": 2024,
+    "busqueda": "windmill valley",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Wingspan",
+    "jugadores": "1-5",
+    "duracion": "40-70 min",
+    "anio": 2019,
+    "busqueda": "wingspan",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Wingspan Pocket",
+    "jugadores": "1-5",
+    "duracion": "25-35 min",
+    "anio": 2026,
+    "busqueda": "wingspan pocket",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Witchdom",
+    "jugadores": "1-5",
+    "duracion": "30-60 min",
+    "anio": 2024,
+    "busqueda": "witchdom",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Wyrmspan",
+    "jugadores": "1-5",
+    "duracion": "90-90 min",
+    "anio": 2024,
+    "busqueda": "wyrmspan",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  },
+  {
+    "nombre": "Yokai Sketch",
+    "jugadores": "2-2",
+    "duracion": "20-20 min",
+    "anio": 2023,
+    "busqueda": "yokai sketch",
+    "duenos": [
+      "Isa y Juan"
+    ],
+    "disponible": true
+  }
 ]

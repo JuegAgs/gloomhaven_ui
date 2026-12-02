@@ -1,0 +1,24 @@
+{
+  "name": "gloomhaven_ui",
+  "version": "1.0.0",
+  "description": "UI for JuegAgs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JuegAgs/gloomhaven_ui.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/JuegAgs/gloomhaven_ui/issues"
+  },
+  "homepage": "https://github.com/JuegAgs/gloomhaven_ui#readme",
+  "dependencies": {
+    "csv-parser": "^3.2.1"
+  }
+}

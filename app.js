@@ -49,40 +49,58 @@ $(document).ready(function() {
 
     // Cargar ludoteca desde games.json
 
-$.getJSON('./data/games.json')
-    .done(function(juegos){
+    $.getJSON('./data/games.json')
+        .done(function(juegos){
 
-        const container = $('#ludotecaContainer');
+            const container = $('#ludotecaContainer');
 
-        juegos.forEach(function(juego){
+            $('#gamesCount').text(
+                `🎲 ${juegos.length} juegos registrados`
+            );
 
-            const tarjeta = `
-                <div class="game-card"
-                     data-name="${juego.nombre.toLowerCase()}"
-                     data-mechanic="${juego.busqueda.toLowerCase()}">
+            juegos.forEach(function(juego){
 
-                    <strong>${juego.nombre}</strong>
+                const tarjeta = `
 
-                    <div class="game-meta">
-                        Mecánicas: ${juego.mecanicas}
+                    <div class="game-card"
+                        data-name="${juego.nombre.toLowerCase()}"
+                        data-mechanic="${juego.busqueda.toLowerCase()}">
+
+                        <strong>${juego.nombre}</strong>
+
+                        <div class="game-meta">
+                            👥 Jugadores: ${juego.jugadores}
+                        </div>
+
+                        <div class="game-meta">
+                            ⏱️ Duración: ${juego.duracion}
+                        </div>
+
+                        <div class="game-meta">
+                            📅 Año: ${juego.anio}
+                        </div>
+
+                        <div class="game-meta">
+                            👤 Propietarios:
+                            ${juego.duenos.join(', ')}
+                        </div>
+
                     </div>
 
-                    <div class="game-meta">
-                        <strong>Dueño:</strong> ${juego.dueno}
-                    </div>
+                `;
 
-                </div>
-            `;
+                container.append(tarjeta);
 
-            container.append(tarjeta);
+            });
+
+        })
+        .fail(function(){
+
+            console.error(
+                'No se pudo cargar games.json'
+            );
 
         });
-
-    })
-    .fail(function(){
-        console.error('No se pudo cargar games.json');
-    });
-});
 
 // Cargar eventos desde eventos.json
 
