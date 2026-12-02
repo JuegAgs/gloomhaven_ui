@@ -65,26 +65,36 @@ $(document).ready(function () {
         juegos.forEach(function(juego){
 
             container.append(`
-                <div class="game-card">
-                    <strong>${juego.nombre}</strong>
 
-                    <div class="game-meta">
-                        👥 Jugadores: ${juego.jugadores}
-                    </div>
+            <div class="game-card">
 
-                    <div class="game-meta">
-                        ⏱️ Duración: ${juego.duracion}
-                    </div>
+                <img
+                    src="${juego.imagen || './assets/images/no-image.jpg'}"
+                    alt="${juego.nombre}"
+                    class="game-image">
 
-                    <div class="game-meta">
-                        📅 Año: ${juego.anio}
-                    </div>
+                <strong>${juego.nombre}</strong>
 
-                    <div class="game-meta">
-                        👤 Propietarios: ${juego.duenos.join(', ')}
-                    </div>
+                <div class="game-meta">
+                    👥 Jugadores: ${juego.jugadores}
                 </div>
-            `);
+
+                <div class="game-meta">
+                    ⏱️ Duración: ${juego.duracion}
+                </div>
+
+                <div class="game-meta">
+                    📅 Año: ${juego.anio}
+                </div>
+
+                <div class="game-meta">
+                    👤 Propietarios:
+                    ${juego.duenos.join(', ')}
+                </div>
+
+            </div>
+
+        `);
 
         });
 

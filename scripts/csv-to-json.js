@@ -4,42 +4,42 @@ const csv = require('csv-parser');
 const juegos = [];
 
 fs.createReadStream('./data/collection.csv')
-
   .pipe(csv())
-
   .on('data', (row) => {
-
     const nombre = row.objectname?.trim();
-
     if (!nombre) return;
 
     const juego = {
 
-      nombre: nombre,
+    bggid: Number(row.objectid),
 
-      jugadores: `${row.minplayers}-${row.maxplayers}`,
+    nombre: nombre,
 
-      duracion:
+    imagen: null,
+
+    jugadores:
+        `${row.minplayers}-${row.maxplayers}`,
+
+    duracion:
         `${row.minplaytime}-${row.maxplaytime} min`,
 
-      anio: Number(row.yearpublished),
+    anio: Number(row.yearpublished),
 
-      busqueda: nombre.toLowerCase(),
+    busqueda: nombre.toLowerCase(),
 
-      duenos: [
+    duenos: [
         "Isa y Juan"
-      ],
+    ],
 
-      disponible: true
+    disponible: true
 
-    };
+};
 
     juegos.push(juego);
 
   })
 
   .on('end', () => {
-
     juegos.sort((a, b) =>
       a.nombre.localeCompare(b.nombre)
     );

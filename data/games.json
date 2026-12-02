@@ -1,6 +1,8 @@
 [
   {
+    "bggid": 455197,
     "nombre": "¿Sos un Robot?",
+    "imagen": null,
     "jugadores": "2-8",
     "duracion": "2-5 min",
     "anio": 2025,
@@ -11,7 +13,9 @@
     "disponible": true
   },
   {
+    "bggid": 371947,
     "nombre": "3 Ring Circus",
+    "imagen": null,
     "jugadores": "1-4",
     "duracion": "45-75 min",
     "anio": 2023,
@@ -22,7 +26,9 @@
     "disponible": true
   },
   {
+    "bggid": 400205,
     "nombre": "5 Towers",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "15-30 min",
     "anio": 2023,
@@ -33,7 +39,9 @@
     "disponible": true
   },
   {
+    "bggid": 207830,
     "nombre": "5-Minute Dungeon",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "5-30 min",
     "anio": 2017,
@@ -44,7 +52,9 @@
     "disponible": true
   },
   {
+    "bggid": 432542,
     "nombre": "Acuarella",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "35-60 min",
     "anio": 2025,
@@ -55,7 +65,9 @@
     "disponible": true
   },
   {
+    "bggid": 422732,
     "nombre": "Agent Avenue",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "10-20 min",
     "anio": 2024,
@@ -66,7 +78,9 @@
     "disponible": true
   },
   {
+    "bggid": 384138,
     "nombre": "Al chile",
+    "imagen": null,
     "jugadores": "3-12",
     "duracion": "10-180 min",
     "anio": 2023,
@@ -77,7 +91,9 @@
     "disponible": true
   },
   {
+    "bggid": 342942,
     "nombre": "Ark Nova",
+    "imagen": null,
     "jugadores": "1-4",
     "duracion": "90-150 min",
     "anio": 2021,
@@ -88,7 +104,9 @@
     "disponible": true
   },
   {
+    "bggid": 230802,
     "nombre": "Azul",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "30-45 min",
     "anio": 2017,
@@ -99,7 +117,9 @@
     "disponible": true
   },
   {
+    "bggid": 431038,
     "nombre": "Azul Duel",
+    "imagen": null,
     "jugadores": "2-2",
     "duracion": "45-45 min",
     "anio": 2025,
@@ -110,7 +130,9 @@
     "disponible": true
   },
   {
+    "bggid": 256226,
     "nombre": "Azul: Stained Glass of Sintra",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "30-45 min",
     "anio": 2018,
@@ -121,7 +143,9 @@
     "disponible": true
   },
   {
+    "bggid": 287954,
     "nombre": "Azul: Summer Pavilion",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "30-45 min",
     "anio": 2019,
@@ -132,7 +156,9 @@
     "disponible": true
   },
   {
+    "bggid": 351538,
     "nombre": "Bamboo",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "90-110 min",
     "anio": 2023,
@@ -143,7 +169,9 @@
     "disponible": true
   },
   {
+    "bggid": 393114,
     "nombre": "Barbecubes",
+    "imagen": null,
     "jugadores": "2-6",
     "duracion": "3-15 min",
     "anio": 2025,
@@ -154,7 +182,9 @@
     "disponible": true
   },
   {
+    "bggid": 323612,
     "nombre": "Bitoku",
+    "imagen": null,
     "jugadores": "1-4",
     "duracion": "120-120 min",
     "anio": 2021,
@@ -165,7 +195,9 @@
     "disponible": true
   },
   {
+    "bggid": 436594,
     "nombre": "Blaster Magnets",
+    "imagen": null,
     "jugadores": "2-8",
     "duracion": "10-20 min",
     "anio": 2024,
@@ -176,7 +208,9 @@
     "disponible": true
   },
   {
+    "bggid": 413246,
     "nombre": "Bomb Busters",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "30-30 min",
     "anio": 2024,
@@ -187,7 +221,9 @@
     "disponible": true
   },
   {
+    "bggid": 458571,
     "nombre": "Bookshelf",
+    "imagen": null,
     "jugadores": "1-6",
     "duracion": "15-20 min",
     "anio": 2026,
@@ -198,7 +234,9 @@
     "disponible": true
   },
   {
+    "bggid": 371055,
     "nombre": "Buffet Boss",
+    "imagen": null,
     "jugadores": "1-5",
     "duracion": "15-25 min",
     "anio": 2023,
@@ -209,7 +247,9 @@
     "disponible": true
   },
   {
+    "bggid": 453698,
     "nombre": "Calcetos",
+    "imagen": null,
     "jugadores": "2-7",
     "duracion": "30-30 min",
     "anio": 2025,
@@ -220,7 +260,9 @@
     "disponible": true
   },
   {
+    "bggid": 283155,
     "nombre": "Calico",
+    "imagen": null,
     "jugadores": "1-4",
     "duracion": "30-45 min",
     "anio": 2020,
@@ -231,7 +273,9 @@
     "disponible": true
   },
   {
+    "bggid": 260605,
     "nombre": "Camel Up (Second Edition)",
+    "imagen": null,
     "jugadores": "3-8",
     "duracion": "30-45 min",
     "anio": 2018,
@@ -242,7 +286,9 @@
     "disponible": true
   },
   {
+    "bggid": 41,
     "nombre": "Can't Stop",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "30-30 min",
     "anio": 1980,
@@ -253,7 +299,9 @@
     "disponible": true
   },
   {
+    "bggid": 290236,
     "nombre": "Canvas",
+    "imagen": null,
     "jugadores": "1-5",
     "duracion": "30-30 min",
     "anio": 2021,
@@ -264,7 +312,9 @@
     "disponible": true
   },
   {
+    "bggid": 371924,
     "nombre": "Canvas: Finishing Touches",
+    "imagen": null,
     "jugadores": "1-5",
     "duracion": "30-30 min",
     "anio": 2023,
@@ -275,7 +325,9 @@
     "disponible": true
   },
   {
+    "bggid": 335172,
     "nombre": "Canvas: Reflections",
+    "imagen": null,
     "jugadores": "1-5",
     "duracion": "30-30 min",
     "anio": 2022,
@@ -286,7 +338,9 @@
     "disponible": true
   },
   {
+    "bggid": 822,
     "nombre": "Carcassonne",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "30-45 min",
     "anio": 2000,
@@ -297,7 +351,9 @@
     "disponible": true
   },
   {
+    "bggid": 422423,
     "nombre": "Casa Fantasma",
+    "imagen": null,
     "jugadores": "2-8",
     "duracion": "10-30 min",
     "anio": 2024,
@@ -308,7 +364,9 @@
     "disponible": true
   },
   {
+    "bggid": 359502,
     "nombre": "Casting Shadows",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "30-60 min",
     "anio": 2023,
@@ -319,7 +377,9 @@
     "disponible": true
   },
   {
+    "bggid": 416851,
     "nombre": "Castle Combo",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "10-25 min",
     "anio": 2024,
@@ -330,7 +390,9 @@
     "disponible": true
   },
   {
+    "bggid": 433074,
     "nombre": "Cat Between Us",
+    "imagen": null,
     "jugadores": "2-6",
     "duracion": "15-40 min",
     "anio": 2024,
@@ -341,7 +403,9 @@
     "disponible": true
   },
   {
+    "bggid": 345972,
     "nombre": "Cat in the Box: Deluxe Edition",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "20-40 min",
     "anio": 2022,
@@ -352,7 +416,9 @@
     "disponible": true
   },
   {
+    "bggid": 184842,
     "nombre": "Catan Junior",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "30-30 min",
     "anio": 2014,
@@ -363,7 +429,9 @@
     "disponible": true
   },
   {
+    "bggid": 191710,
     "nombre": "Catan: Big Box",
+    "imagen": null,
     "jugadores": "3-6",
     "duracion": "75-75 min",
     "anio": 2016,
@@ -374,7 +442,9 @@
     "disponible": true
   },
   {
+    "bggid": 428106,
     "nombre": "Catfé",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "5-20 min",
     "anio": 2024,
@@ -385,7 +455,9 @@
     "disponible": true
   },
   {
+    "bggid": 449893,
     "nombre": "Cereal Killer",
+    "imagen": null,
     "jugadores": "2-3",
     "duracion": "10-15 min",
     "anio": 2025,
@@ -396,7 +468,9 @@
     "disponible": true
   },
   {
+    "bggid": 419721,
     "nombre": "Chaos Ramen",
+    "imagen": null,
     "jugadores": "2-6",
     "duracion": "5-20 min",
     "anio": 2025,
@@ -407,7 +481,9 @@
     "disponible": true
   },
   {
+    "bggid": 105593,
     "nombre": "Cheating Moth",
+    "imagen": null,
     "jugadores": "3-5",
     "duracion": "30-30 min",
     "anio": 2011,
@@ -418,7 +494,9 @@
     "disponible": true
   },
   {
+    "bggid": 459368,
     "nombre": "COCO The Clown: The Cardgame",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "30-30 min",
     "anio": 2025,
@@ -429,7 +507,9 @@
     "disponible": true
   },
   {
+    "bggid": 178900,
     "nombre": "Codenames",
+    "imagen": null,
     "jugadores": "2-8",
     "duracion": "15-15 min",
     "anio": 2015,
@@ -440,7 +520,9 @@
     "disponible": true
   },
   {
+    "bggid": 377061,
     "nombre": "Coffee Rush",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "30-30 min",
     "anio": 2023,
@@ -451,7 +533,9 @@
     "disponible": true
   },
   {
+    "bggid": 452335,
     "nombre": "Coffee Rush: Grab & Go",
+    "imagen": null,
     "jugadores": "2-6",
     "duracion": "15-15 min",
     "anio": 2025,
@@ -462,7 +546,9 @@
     "disponible": true
   },
   {
+    "bggid": 411435,
     "nombre": "Coffee Rush: Piece of Cake",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "30-30 min",
     "anio": 2024,
@@ -473,7 +559,9 @@
     "disponible": true
   },
   {
+    "bggid": 390422,
     "nombre": "Command of Nature",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "30-60 min",
     "anio": 2024,
@@ -484,7 +572,9 @@
     "disponible": true
   },
   {
+    "bggid": 377378,
     "nombre": "Compostate Bien: El Juego",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "30-90 min",
     "anio": 2023,
@@ -495,7 +585,9 @@
     "disponible": true
   },
   {
+    "bggid": 307159,
     "nombre": "Cortex Challenge: Print & Play Demo",
+    "imagen": null,
     "jugadores": "2-6",
     "duracion": "15-15 min",
     "anio": 2020,
@@ -506,7 +598,9 @@
     "disponible": true
   },
   {
+    "bggid": 274784,
     "nombre": "Cosmic Cow Collectors",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "10-20 min",
     "anio": 2024,
@@ -517,7 +611,9 @@
     "disponible": true
   },
   {
+    "bggid": 245476,
     "nombre": "CuBirds",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "20-20 min",
     "anio": 2018,
@@ -528,7 +624,9 @@
     "disponible": true
   },
   {
+    "bggid": 402677,
     "nombre": "Daitoshi",
+    "imagen": null,
     "jugadores": "1-4",
     "duracion": "120-120 min",
     "anio": 2024,
@@ -539,7 +637,9 @@
     "disponible": true
   },
   {
+    "bggid": 298397,
     "nombre": "Der verzauberte Turm",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "10-15 min",
     "anio": 2016,
@@ -550,7 +650,9 @@
     "disponible": true
   },
   {
+    "bggid": 391561,
     "nombre": "Disney Villainous: Introduction to Evil",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "50-50 min",
     "anio": 2023,
@@ -561,7 +663,9 @@
     "disponible": true
   },
   {
+    "bggid": 39856,
     "nombre": "Dixit",
+    "imagen": null,
     "jugadores": "3-8",
     "duracion": "30-30 min",
     "anio": 2008,
@@ -572,7 +676,9 @@
     "disponible": true
   },
   {
+    "bggid": 156189,
     "nombre": "Dixit: Daydreams",
+    "imagen": null,
     "jugadores": "3-6",
     "duracion": "30-30 min",
     "anio": 2014,
@@ -583,7 +689,9 @@
     "disponible": true
   },
   {
+    "bggid": 381308,
     "nombre": "Dixit: Disney Edition",
+    "imagen": null,
     "jugadores": "3-6",
     "duracion": "30-30 min",
     "anio": 2023,
@@ -594,7 +702,9 @@
     "disponible": true
   },
   {
+    "bggid": 174090,
     "nombre": "Dixit: Memories",
+    "imagen": null,
     "jugadores": "3-6",
     "duracion": "30-30 min",
     "anio": 2015,
@@ -605,7 +715,9 @@
     "disponible": true
   },
   {
+    "bggid": 420975,
     "nombre": "Dodos Riding Dinos: First Race",
+    "imagen": null,
     "jugadores": "2-6",
     "duracion": "15-20 min",
     "anio": 2025,
@@ -616,7 +728,9 @@
     "disponible": true
   },
   {
+    "bggid": 2394,
     "nombre": "Dominoes",
+    "imagen": null,
     "jugadores": "2-10",
     "duracion": "30-30 min",
     "anio": 1500,
@@ -627,7 +741,9 @@
     "disponible": true
   },
   {
+    "bggid": 172600,
     "nombre": "Dungeon Busters",
+    "imagen": null,
     "jugadores": "3-5",
     "duracion": "20-20 min",
     "anio": 2014,
@@ -638,7 +754,9 @@
     "disponible": true
   },
   {
+    "bggid": 199792,
     "nombre": "Everdell",
+    "imagen": null,
     "jugadores": "1-4",
     "duracion": "40-80 min",
     "anio": 2018,
@@ -649,7 +767,9 @@
     "disponible": true
   },
   {
+    "bggid": 332397,
     "nombre": "Everdell: Mistwood",
+    "imagen": null,
     "jugadores": "1-4",
     "duracion": "40-100 min",
     "anio": 2022,
@@ -660,7 +780,9 @@
     "disponible": true
   },
   {
+    "bggid": 269968,
     "nombre": "EXIT: The Game – The Haunted Roller Coaster",
+    "imagen": null,
     "jugadores": "1-4",
     "duracion": "45-90 min",
     "anio": 2019,
@@ -671,7 +793,9 @@
     "disponible": true
   },
   {
+    "bggid": 172225,
     "nombre": "Exploding Kittens",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "15-15 min",
     "anio": 2015,
@@ -682,7 +806,9 @@
     "disponible": true
   },
   {
+    "bggid": 256804,
     "nombre": "Exploding Kittens: Party Pack",
+    "imagen": null,
     "jugadores": "2-10",
     "duracion": "15-15 min",
     "anio": 2017,
@@ -693,7 +819,9 @@
     "disponible": true
   },
   {
+    "bggid": 436892,
     "nombre": "Fierro Viejo",
+    "imagen": null,
     "jugadores": "2-6",
     "duracion": "45-150 min",
     "anio": 2024,
@@ -704,7 +832,9 @@
     "disponible": true
   },
   {
+    "bggid": 40628,
     "nombre": "Finca",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "45-45 min",
     "anio": 2009,
@@ -715,7 +845,9 @@
     "disponible": true
   },
   {
+    "bggid": 352574,
     "nombre": "Fit to Print",
+    "imagen": null,
     "jugadores": "1-6",
     "duracion": "15-30 min",
     "anio": 2023,
@@ -726,7 +858,9 @@
     "disponible": true
   },
   {
+    "bggid": 336986,
     "nombre": "Flamecraft",
+    "imagen": null,
     "jugadores": "1-5",
     "duracion": "60-60 min",
     "anio": 2022,
@@ -737,7 +871,9 @@
     "disponible": true
   },
   {
+    "bggid": 439305,
     "nombre": "Flamecraft Duals",
+    "imagen": null,
     "jugadores": "1-2",
     "duracion": "30-45 min",
     "anio": 2025,
@@ -748,7 +884,9 @@
     "disponible": true
   },
   {
+    "bggid": 354440,
     "nombre": "Flamencos",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "15-15 min",
     "anio": 2022,
@@ -759,7 +897,9 @@
     "disponible": true
   },
   {
+    "bggid": 420087,
     "nombre": "Flip 7",
+    "imagen": null,
     "jugadores": "3-18",
     "duracion": "20-20 min",
     "anio": 2024,
@@ -770,7 +910,9 @@
     "disponible": true
   },
   {
+    "bggid": 417518,
     "nombre": "Floristry",
+    "imagen": null,
     "jugadores": "2-2",
     "duracion": "15-20 min",
     "anio": 2025,
@@ -781,7 +923,9 @@
     "disponible": true
   },
   {
+    "bggid": 404041,
     "nombre": "Flowers",
+    "imagen": null,
     "jugadores": "1-4",
     "duracion": "7-20 min",
     "anio": 2024,
@@ -792,7 +936,9 @@
     "disponible": true
   },
   {
+    "bggid": 391163,
     "nombre": "Forest Shuffle",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "40-60 min",
     "anio": 2023,
@@ -803,7 +949,9 @@
     "disponible": true
   },
   {
+    "bggid": 412576,
     "nombre": "Forest Shuffle: Alpine",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "60-60 min",
     "anio": 2024,
@@ -814,7 +962,9 @@
     "disponible": true
   },
   {
+    "bggid": 438402,
     "nombre": "Forest Shuffle: Dartmoor",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "60-60 min",
     "anio": 2025,
@@ -825,7 +975,9 @@
     "disponible": true
   },
   {
+    "bggid": 438231,
     "nombre": "Forest Shuffle: Exploration",
+    "imagen": null,
     "jugadores": "1-5",
     "duracion": "60-60 min",
     "anio": 2025,
@@ -836,7 +988,9 @@
     "disponible": true
   },
   {
+    "bggid": 339214,
     "nombre": "Fruit Fight",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "20-20 min",
     "anio": 2021,
@@ -847,7 +1001,9 @@
     "disponible": true
   },
   {
+    "bggid": 83195,
     "nombre": "Ghost Blitz",
+    "imagen": null,
     "jugadores": "2-8",
     "duracion": "20-20 min",
     "anio": 2010,
@@ -858,7 +1014,9 @@
     "disponible": true
   },
   {
+    "bggid": 430985,
     "nombre": "Ghost Blitz Mini",
+    "imagen": null,
     "jugadores": "2-8",
     "duracion": "10-30 min",
     "anio": 2024,
@@ -869,7 +1027,9 @@
     "disponible": true
   },
   {
+    "bggid": 351554,
     "nombre": "Go PoP! Presto",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "15-0 min",
     "anio": 2021,
@@ -880,7 +1040,9 @@
     "disponible": true
   },
   {
+    "bggid": 453526,
     "nombre": "Got Five!",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "15-15 min",
     "anio": 2026,
@@ -891,7 +1053,9 @@
     "disponible": true
   },
   {
+    "bggid": 305984,
     "nombre": "GPS",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "10-10 min",
     "anio": 2020,
@@ -902,7 +1066,9 @@
     "disponible": true
   },
   {
+    "bggid": 439561,
     "nombre": "Gruntz",
+    "imagen": null,
     "jugadores": "2-2",
     "duracion": "20-20 min",
     "anio": 2026,
@@ -913,7 +1079,9 @@
     "disponible": true
   },
   {
+    "bggid": 450860,
     "nombre": "Hanami",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "45-45 min",
     "anio": 2026,
@@ -924,7 +1092,9 @@
     "disponible": true
   },
   {
+    "bggid": 325414,
     "nombre": "Happy Little Dinosaurs",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "30-60 min",
     "anio": 2021,
@@ -935,7 +1105,9 @@
     "disponible": true
   },
   {
+    "bggid": 194626,
     "nombre": "Happy Salmon",
+    "imagen": null,
     "jugadores": "3-8",
     "duracion": "2-2 min",
     "anio": 2016,
@@ -946,7 +1118,9 @@
     "disponible": true
   },
   {
+    "bggid": 414317,
     "nombre": "Harmonies",
+    "imagen": null,
     "jugadores": "1-4",
     "duracion": "30-45 min",
     "anio": 2024,
@@ -957,7 +1131,9 @@
     "disponible": true
   },
   {
+    "bggid": 311322,
     "nombre": "Herd Mentality",
+    "imagen": null,
     "jugadores": "4-20",
     "duracion": "20-30 min",
     "anio": 2020,
@@ -968,7 +1144,9 @@
     "disponible": true
   },
   {
+    "bggid": 433927,
     "nombre": "Hibachi: Fired Up!",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "25-25 min",
     "anio": 2025,
@@ -979,7 +1157,9 @@
     "disponible": true
   },
   {
+    "bggid": 220,
     "nombre": "High Society",
+    "imagen": null,
     "jugadores": "3-5",
     "duracion": "15-30 min",
     "anio": 1995,
@@ -990,7 +1170,9 @@
     "disponible": true
   },
   {
+    "bggid": 323598,
     "nombre": "Hitodama",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "40-90 min",
     "anio": 2024,
@@ -1001,7 +1183,9 @@
     "disponible": true
   },
   {
+    "bggid": 318243,
     "nombre": "Hitster",
+    "imagen": null,
     "jugadores": "2-10",
     "duracion": "30-30 min",
     "anio": 2022,
@@ -1012,7 +1196,9 @@
     "disponible": true
   },
   {
+    "bggid": 154597,
     "nombre": "Hive Pocket",
+    "imagen": null,
     "jugadores": "2-2",
     "duracion": "20-20 min",
     "anio": 2010,
@@ -1023,7 +1209,9 @@
     "disponible": true
   },
   {
+    "bggid": 287131,
     "nombre": "Hokus Pokus Flipibus",
+    "imagen": null,
     "jugadores": "2-3",
     "duracion": "0-0 min",
     "anio": 2019,
@@ -1034,7 +1222,9 @@
     "disponible": true
   },
   {
+    "bggid": 284742,
     "nombre": "Honey Buzz",
+    "imagen": null,
     "jugadores": "1-4",
     "duracion": "45-90 min",
     "anio": 2020,
@@ -1045,7 +1235,9 @@
     "disponible": true
   },
   {
+    "bggid": 311314,
     "nombre": "Honey Buzz: Honey Pot Mini Expansion",
+    "imagen": null,
     "jugadores": "1-4",
     "duracion": "45-90 min",
     "anio": 2020,
@@ -1056,7 +1248,9 @@
     "disponible": true
   },
   {
+    "bggid": 423404,
     "nombre": "Hummingbirds",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "10-15 min",
     "anio": 2026,
@@ -1067,7 +1261,9 @@
     "disponible": true
   },
   {
+    "bggid": 376737,
     "nombre": "Jardinero",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "15-15 min",
     "anio": 2022,
@@ -1078,7 +1274,9 @@
     "disponible": true
   },
   {
+    "bggid": 424816,
     "nombre": "Jungo",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "15-15 min",
     "anio": 2025,
@@ -1089,7 +1287,9 @@
     "disponible": true
   },
   {
+    "bggid": 241477,
     "nombre": "Karak",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "45-45 min",
     "anio": 2017,
@@ -1100,7 +1300,9 @@
     "disponible": true
   },
   {
+    "bggid": 463297,
     "nombre": "King of Tokyo: Godzilla",
+    "imagen": null,
     "jugadores": "2-6",
     "duracion": "30-30 min",
     "anio": 2026,
@@ -1111,7 +1313,9 @@
     "disponible": true
   },
   {
+    "bggid": 336755,
     "nombre": "King of Tokyo: Monster Box",
+    "imagen": null,
     "jugadores": "2-6",
     "duracion": "30-30 min",
     "anio": 2021,
@@ -1122,7 +1326,9 @@
     "disponible": true
   },
   {
+    "bggid": 302477,
     "nombre": "Kittin",
+    "imagen": null,
     "jugadores": "2-8",
     "duracion": "3-15 min",
     "anio": 2020,
@@ -1133,7 +1339,9 @@
     "disponible": true
   },
   {
+    "bggid": 329546,
     "nombre": "Kiwi Chow Down",
+    "imagen": null,
     "jugadores": "1-4",
     "duracion": "50-50 min",
     "anio": 2023,
@@ -1144,7 +1352,9 @@
     "disponible": true
   },
   {
+    "bggid": 421606,
     "nombre": "Knitting Circle",
+    "imagen": null,
     "jugadores": "1-4",
     "duracion": "30-45 min",
     "anio": 2025,
@@ -1155,7 +1365,9 @@
     "disponible": true
   },
   {
+    "bggid": 417155,
     "nombre": "Kyoto no Neko",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "35-35 min",
     "anio": 2024,
@@ -1166,7 +1378,9 @@
     "disponible": true
   },
   {
+    "bggid": 437581,
     "nombre": "La Cuenta",
+    "imagen": null,
     "jugadores": "3-8",
     "duracion": "5-15 min",
     "anio": 2025,
@@ -1177,7 +1391,9 @@
     "disponible": true
   },
   {
+    "bggid": 1219,
     "nombre": "Labyrinth",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "20-20 min",
     "anio": 1986,
@@ -1188,7 +1404,9 @@
     "disponible": true
   },
   {
+    "bggid": 448477,
     "nombre": "Lost! in the Woods",
+    "imagen": null,
     "jugadores": "2-8",
     "duracion": "15-15 min",
     "anio": 2025,
@@ -1199,7 +1417,9 @@
     "disponible": true
   },
   {
+    "bggid": 5878,
     "nombre": "Lotería",
+    "imagen": null,
     "jugadores": "2-10",
     "duracion": "10-10 min",
     "anio": 1887,
@@ -1210,7 +1430,9 @@
     "disponible": true
   },
   {
+    "bggid": 277085,
     "nombre": "Love Letter",
+    "imagen": null,
     "jugadores": "2-6",
     "duracion": "20-20 min",
     "anio": 2019,
@@ -1221,7 +1443,9 @@
     "disponible": true
   },
   {
+    "bggid": 420862,
     "nombre": "LUZ",
+    "imagen": null,
     "jugadores": "3-5",
     "duracion": "30-30 min",
     "anio": 2024,
@@ -1232,7 +1456,9 @@
     "disponible": true
   },
   {
+    "bggid": 347616,
     "nombre": "Manda Huevos!",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "10-15 min",
     "anio": 2021,
@@ -1243,7 +1469,9 @@
     "disponible": true
   },
   {
+    "bggid": 364008,
     "nombre": "Maudit Mot Dit",
+    "imagen": null,
     "jugadores": "3-6",
     "duracion": "30-30 min",
     "anio": 2022,
@@ -1254,7 +1482,9 @@
     "disponible": true
   },
   {
+    "bggid": 438120,
     "nombre": "Mission Planets",
+    "imagen": null,
     "jugadores": "2-6",
     "duracion": "40-75 min",
     "anio": 2024,
@@ -1265,7 +1495,9 @@
     "disponible": true
   },
   {
+    "bggid": 63975,
     "nombre": "Mountain Goats",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "20-20 min",
     "anio": 2010,
@@ -1276,7 +1508,9 @@
     "disponible": true
   },
   {
+    "bggid": 352710,
     "nombre": "Ouch!",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "10-15 min",
     "anio": 2022,
@@ -1287,7 +1521,9 @@
     "disponible": true
   },
   {
+    "bggid": 458585,
     "nombre": "Panadero con el Pan",
+    "imagen": null,
     "jugadores": "2-6",
     "duracion": "15-30 min",
     "anio": 2025,
@@ -1298,7 +1534,9 @@
     "disponible": true
   },
   {
+    "bggid": 398996,
     "nombre": "Panda Royale",
+    "imagen": null,
     "jugadores": "2-10",
     "duracion": "20-30 min",
     "anio": 2024,
@@ -1309,7 +1547,9 @@
     "disponible": true
   },
   {
+    "bggid": 121073,
     "nombre": "Panic Lab",
+    "imagen": null,
     "jugadores": "2-10",
     "duracion": "10-30 min",
     "anio": 2012,
@@ -1320,7 +1560,9 @@
     "disponible": true
   },
   {
+    "bggid": 163412,
     "nombre": "Patchwork",
+    "imagen": null,
     "jugadores": "2-2",
     "duracion": "15-30 min",
     "anio": 2014,
@@ -1331,7 +1573,9 @@
     "disponible": true
   },
   {
+    "bggid": 56933,
     "nombre": "Penguin Party",
+    "imagen": null,
     "jugadores": "2-6",
     "duracion": "15-15 min",
     "anio": 2008,
@@ -1342,7 +1586,9 @@
     "disponible": true
   },
   {
+    "bggid": 123885,
     "nombre": "Pick-a-Dog",
+    "imagen": null,
     "jugadores": "1-5",
     "duracion": "15-15 min",
     "anio": 2012,
@@ -1353,7 +1599,9 @@
     "disponible": true
   },
   {
+    "bggid": 400752,
     "nombre": "Piles!",
+    "imagen": null,
     "jugadores": "2-8",
     "duracion": "10-10 min",
     "anio": 2023,
@@ -1364,7 +1612,9 @@
     "disponible": true
   },
   {
+    "bggid": 381836,
     "nombre": "Pim Pam Pum",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "15-15 min",
     "anio": 2023,
@@ -1375,7 +1625,9 @@
     "disponible": true
   },
   {
+    "bggid": 446249,
     "nombre": "Piñatas",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "30-40 min",
     "anio": 2025,
@@ -1386,7 +1638,9 @@
     "disponible": true
   },
   {
+    "bggid": 140,
     "nombre": "Pit",
+    "imagen": null,
     "jugadores": "3-8",
     "duracion": "30-90 min",
     "anio": 1903,
@@ -1397,7 +1651,9 @@
     "disponible": true
   },
   {
+    "bggid": 368017,
     "nombre": "Point City",
+    "imagen": null,
     "jugadores": "1-4",
     "duracion": "15-30 min",
     "anio": 2023,
@@ -1408,7 +1664,9 @@
     "disponible": true
   },
   {
+    "bggid": 274960,
     "nombre": "Point Salad",
+    "imagen": null,
     "jugadores": "2-6",
     "duracion": "15-30 min",
     "anio": 2019,
@@ -1419,7 +1677,9 @@
     "disponible": true
   },
   {
+    "bggid": 410774,
     "nombre": "Polaris",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "30-50 min",
     "anio": 2025,
@@ -1430,7 +1690,9 @@
     "disponible": true
   },
   {
+    "bggid": 453174,
     "nombre": "Potion Explosion: Collector's Edition",
+    "imagen": null,
     "jugadores": "2-6",
     "duracion": "30-45 min",
     "anio": 2025,
@@ -1441,7 +1703,9 @@
     "disponible": true
   },
   {
+    "bggid": 441706,
     "nombre": "Quacks: All-In Edition",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "45-45 min",
     "anio": 2025,
@@ -1452,7 +1716,9 @@
     "disponible": true
   },
   {
+    "bggid": 172881,
     "nombre": "Quartz",
+    "imagen": null,
     "jugadores": "3-5",
     "duracion": "45-60 min",
     "anio": 2015,
@@ -1463,7 +1729,9 @@
     "disponible": true
   },
   {
+    "bggid": 12,
     "nombre": "Ra",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "45-60 min",
     "anio": 1999,
@@ -1474,7 +1742,9 @@
     "disponible": true
   },
   {
+    "bggid": 350431,
     "nombre": "Railways",
+    "imagen": null,
     "jugadores": "1-1",
     "duracion": "30-60 min",
     "anio": 2022,
@@ -1485,7 +1755,9 @@
     "disponible": true
   },
   {
+    "bggid": 411981,
     "nombre": "Ranking Top",
+    "imagen": null,
     "jugadores": "3-5",
     "duracion": "15-25 min",
     "anio": 2024,
@@ -1496,7 +1768,9 @@
     "disponible": true
   },
   {
+    "bggid": 381249,
     "nombre": "Rebel Princess",
+    "imagen": null,
     "jugadores": "3-6",
     "duracion": "30-40 min",
     "anio": 2023,
@@ -1507,7 +1781,9 @@
     "disponible": true
   },
   {
+    "bggid": 350637,
     "nombre": "Regroup! Chicken Army",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "10-20 min",
     "anio": 2023,
@@ -1518,7 +1794,9 @@
     "disponible": true
   },
   {
+    "bggid": 287228,
     "nombre": "Risky Mixes",
+    "imagen": null,
     "jugadores": "4-10",
     "duracion": "15-20 min",
     "anio": 2019,
@@ -1529,7 +1807,9 @@
     "disponible": true
   },
   {
+    "bggid": 407297,
     "nombre": "River Valley Glassworks",
+    "imagen": null,
     "jugadores": "1-5",
     "duracion": "25-45 min",
     "anio": 2024,
@@ -1540,7 +1820,9 @@
     "disponible": true
   },
   {
+    "bggid": 237182,
     "nombre": "Root",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "60-90 min",
     "anio": 2018,
@@ -1551,7 +1833,9 @@
     "disponible": true
   },
   {
+    "bggid": 199561,
     "nombre": "Sagrada",
+    "imagen": null,
     "jugadores": "1-4",
     "duracion": "45-45 min",
     "anio": 2017,
@@ -1562,7 +1846,9 @@
     "disponible": true
   },
   {
+    "bggid": 402669,
     "nombre": "Sand",
+    "imagen": null,
     "jugadores": "1-4",
     "duracion": "120-120 min",
     "anio": 2024,
@@ -1573,7 +1859,9 @@
     "disponible": true
   },
   {
+    "bggid": 315882,
     "nombre": "Santa Cookie Elf Candy Snowman",
+    "imagen": null,
     "jugadores": "3-8",
     "duracion": "10-10 min",
     "anio": 2019,
@@ -1584,7 +1872,9 @@
     "disponible": true
   },
   {
+    "bggid": 194655,
     "nombre": "Santorini",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "20-20 min",
     "anio": 2016,
@@ -1595,7 +1885,9 @@
     "disponible": true
   },
   {
+    "bggid": 291453,
     "nombre": "SCOUT",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "20-20 min",
     "anio": 2019,
@@ -1606,7 +1898,9 @@
     "disponible": true
   },
   {
+    "bggid": 169786,
     "nombre": "Scythe",
+    "imagen": null,
     "jugadores": "1-5",
     "duracion": "115-115 min",
     "anio": 2016,
@@ -1617,7 +1911,9 @@
     "disponible": true
   },
   {
+    "bggid": 367220,
     "nombre": "Sea Salt & Paper",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "30-45 min",
     "anio": 2022,
@@ -1628,7 +1924,9 @@
     "disponible": true
   },
   {
+    "bggid": 2375,
     "nombre": "Sequence",
+    "imagen": null,
     "jugadores": "2-12",
     "duracion": "10-30 min",
     "anio": 1982,
@@ -1639,7 +1937,9 @@
     "disponible": true
   },
   {
+    "bggid": 305986,
     "nombre": "Sequoia",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "10-10 min",
     "anio": 2020,
@@ -1650,7 +1950,9 @@
     "disponible": true
   },
   {
+    "bggid": 151015,
     "nombre": "Shape Up",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "10-10 min",
     "anio": 2013,
@@ -1661,7 +1963,9 @@
     "disponible": true
   },
   {
+    "bggid": 333953,
     "nombre": "Shiki",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "15-15 min",
     "anio": 2020,
@@ -1672,7 +1976,9 @@
     "disponible": true
   },
   {
+    "bggid": 460999,
     "nombre": "Shiki: Invierno",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "15-15 min",
     "anio": 2025,
@@ -1683,7 +1989,9 @@
     "disponible": true
   },
   {
+    "bggid": 150145,
     "nombre": "Skull King",
+    "imagen": null,
     "jugadores": "2-8",
     "duracion": "30-30 min",
     "anio": 2013,
@@ -1694,7 +2002,9 @@
     "disponible": true
   },
   {
+    "bggid": 358050,
     "nombre": "Sleeping Queens 2: The Rescue!",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "20-20 min",
     "anio": 2022,
@@ -1705,7 +2015,9 @@
     "disponible": true
   },
   {
+    "bggid": 460994,
     "nombre": "Sobresaltos",
+    "imagen": null,
     "jugadores": "2-6",
     "duracion": "15-15 min",
     "anio": 2025,
@@ -1716,7 +2028,9 @@
     "disponible": true
   },
   {
+    "bggid": 148228,
     "nombre": "Splendor",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "30-30 min",
     "anio": 2014,
@@ -1727,7 +2041,9 @@
     "disponible": true
   },
   {
+    "bggid": 364073,
     "nombre": "Splendor Duel",
+    "imagen": null,
     "jugadores": "2-2",
     "duracion": "30-30 min",
     "anio": 2022,
@@ -1738,7 +2054,9 @@
     "disponible": true
   },
   {
+    "bggid": 12346,
     "nombre": "Spooky Stairs",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "10-15 min",
     "anio": 2003,
@@ -1749,7 +2067,9 @@
     "disponible": true
   },
   {
+    "bggid": 63268,
     "nombre": "Spot it!",
+    "imagen": null,
     "jugadores": "2-8",
     "duracion": "15-15 min",
     "anio": 2009,
@@ -1760,7 +2080,9 @@
     "disponible": true
   },
   {
+    "bggid": 365534,
     "nombre": "Spy Guy",
+    "imagen": null,
     "jugadores": "1-4",
     "duracion": "20-20 min",
     "anio": 2022,
@@ -1771,7 +2093,9 @@
     "disponible": true
   },
   {
+    "bggid": 432947,
     "nombre": "Spy Guy: Pyramid",
+    "imagen": null,
     "jugadores": "1-4",
     "duracion": "20-20 min",
     "anio": 2024,
@@ -1782,7 +2106,9 @@
     "disponible": true
   },
   {
+    "bggid": 413533,
     "nombre": "Stickers",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "15-30 min",
     "anio": 2024,
@@ -1793,7 +2119,9 @@
     "disponible": true
   },
   {
+    "bggid": 425428,
     "nombre": "Survive The Island",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "45-45 min",
     "anio": 2024,
@@ -1804,7 +2132,9 @@
     "disponible": true
   },
   {
+    "bggid": 192291,
     "nombre": "Sushi Go Party!",
+    "imagen": null,
     "jugadores": "2-8",
     "duracion": "20-20 min",
     "anio": 2016,
@@ -1815,7 +2145,9 @@
     "disponible": true
   },
   {
+    "bggid": 392611,
     "nombre": "Sushi Go!: Spin Some for Dim Sum",
+    "imagen": null,
     "jugadores": "2-6",
     "duracion": "20-20 min",
     "anio": 2023,
@@ -1826,7 +2158,9 @@
     "disponible": true
   },
   {
+    "bggid": 363614,
     "nombre": "Switchbacks",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "15-15 min",
     "anio": 2022,
@@ -1837,7 +2171,9 @@
     "disponible": true
   },
   {
+    "bggid": 253664,
     "nombre": "Taco Cat Goat Cheese Pizza",
+    "imagen": null,
     "jugadores": "2-8",
     "duracion": "10-30 min",
     "anio": 2018,
@@ -1848,7 +2184,9 @@
     "disponible": true
   },
   {
+    "bggid": 426912,
     "nombre": "Tea Witches",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "60-120 min",
     "anio": 2025,
@@ -1859,7 +2197,9 @@
     "disponible": true
   },
   {
+    "bggid": 335609,
     "nombre": "TEN",
+    "imagen": null,
     "jugadores": "1-5",
     "duracion": "15-30 min",
     "anio": 2021,
@@ -1870,7 +2210,9 @@
     "disponible": true
   },
   {
+    "bggid": 435500,
     "nombre": "TETO",
+    "imagen": null,
     "jugadores": "4-10",
     "duracion": "20-30 min",
     "anio": 2025,
@@ -1881,7 +2223,9 @@
     "disponible": true
   },
   {
+    "bggid": 375651,
     "nombre": "That's Not a Hat",
+    "imagen": null,
     "jugadores": "3-8",
     "duracion": "15-15 min",
     "anio": 2023,
@@ -1892,7 +2236,9 @@
     "disponible": true
   },
   {
+    "bggid": 271320,
     "nombre": "The Castles of Burgundy",
+    "imagen": null,
     "jugadores": "1-4",
     "duracion": "70-120 min",
     "anio": 2019,
@@ -1903,7 +2249,9 @@
     "disponible": true
   },
   {
+    "bggid": 256980,
     "nombre": "The Color Monster",
+    "imagen": null,
     "jugadores": "2-5",
     "duracion": "25-25 min",
     "anio": 2018,
@@ -1914,7 +2262,9 @@
     "disponible": true
   },
   {
+    "bggid": 326908,
     "nombre": "The Curse of the Maldita Diamond",
+    "imagen": null,
     "jugadores": "2-6",
     "duracion": "20-20 min",
     "anio": 2021,
@@ -1925,7 +2275,9 @@
     "disponible": true
   },
   {
+    "bggid": 314421,
     "nombre": "The Fuzzies",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "5-15 min",
     "anio": 2021,
@@ -1936,7 +2288,9 @@
     "disponible": true
   },
   {
+    "bggid": 41916,
     "nombre": "The Magic Labyrinth",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "20-30 min",
     "anio": 2009,
@@ -1947,7 +2301,9 @@
     "disponible": true
   },
   {
+    "bggid": 244992,
     "nombre": "The Mind",
+    "imagen": null,
     "jugadores": "2-4",
     "duracion": "20-20 min",
     "anio": 2018,
@@ -1958,7 +2314,9 @@
     "disponible": true
   },
   {
+    "bggid": 25821,
     "nombre": "The Werewolves of Miller's Hollow",
+    "imagen": null,
     "jugadores": "8-18",
     "duracion": "30-30 min",
     "anio": 2001,
@@ -1969,7 +2327,9 @@
     "disponible": true
   },
   {
+    "bggid": 428589,
     "nombre": "Thief's Market",
+    "imagen": null,
     "jugadores": "3-5",
     "duracion": "30-60 min",
     "anio": 2025,
@@ -1980,7 +2340,9 @@
     "disponible": true
   },
   {
+    "bggid": 274533,
     "nombre": "Throw Throw Burrito",
+    "imagen": null,
     "jugadores": "2-6",
     "duracion": "15-15 min",
     "anio": 2019,
@@ -1991,7 +2353,9 @@
     "disponible": true
   },
   {
+    "bggid": 422436,
     "nombre": "Tinderblox: Storm Edition",
+    "imagen": null,
     "jugadores": "2-6",
     "duracion": "3-15 min",
     "anio": 2024,
@@ -2002,7 +2366,9 @@
     "disponible": true
   },
   {
+    "bggid": 300905,
     "nombre": "Top Ten",
+    "imagen": null,
     "jugadores": "4-9",
     "duracion": "30-30 min",
     "anio": 2020,
@@ -2013,7 +2379,9 @@
     "disponible": true
   },
   {
+    "bggid": 352515,
     "nombre": "Trio",
+    "imagen": null,
     "jugadores": "3-6",
     "duracion": "15-15 min",
     "anio": 2021,
@@ -2024,7 +2392,9 @@
     "disponible": true
   },
   {
+    "bggid": 402299,
     "nombre": "Triplets",
+    "imagen": null,
     "jugadores": "2-6",
     "duracion": "15-15 min",
     "anio": 2023,
@@ -2035,7 +2405,9 @@
     "disponible": true
   },
   {
+    "bggid": 16986,
     "nombre": "Ubongo",
+    "imagen": null,
     "jugadores": "1-4",
     "duracion": "25-25 min",
     "anio": 2003,
@@ -2046,7 +2418,9 @@
     "disponible": true
   },
   {
+    "bggid": 12157,
     "nombre": "Unanimo",
+    "imagen": null,
     "jugadores": "3-8",
     "duracion": "30-30 min",
     "anio": 1990,
@@ -2057,7 +2431,9 @@
     "disponible": true
   },
   {
+    "bggid": 2223,
     "nombre": "UNO",
+    "imagen": null,
     "jugadores": "2-10",
     "duracion": "30-30 min",
     "anio": 1971,
@@ -2068,7 +2444,9 @@
     "disponible": true
   },
   {
+    "bggid": 5585,
     "nombre": "UNO: Harry Potter",
+    "imagen": null,
     "jugadores": "2-10",
     "duracion": "30-30 min",
     "anio": 2000,
@@ -2079,7 +2457,9 @@
     "disponible": true
   },
   {
+    "bggid": 209095,
     "nombre": "UNO: Super Mario",
+    "imagen": null,
     "jugadores": "2-10",
     "duracion": "0-0 min",
     "anio": 2016,
@@ -2090,7 +2470,9 @@
     "disponible": true
   },
   {
+    "bggid": 180020,
     "nombre": "Virus!",
+    "imagen": null,
     "jugadores": "2-6",
     "duracion": "20-20 min",
     "anio": 2015,
@@ -2101,7 +2483,9 @@
     "disponible": true
   },
   {
+    "bggid": 355483,
     "nombre": "Wandering Towers",
+    "imagen": null,
     "jugadores": "1-6",
     "duracion": "30-30 min",
     "anio": 2022,
@@ -2112,7 +2496,9 @@
     "disponible": true
   },
   {
+    "bggid": 456246,
     "nombre": "Wandering Towers: The Magic Tower",
+    "imagen": null,
     "jugadores": "2-6",
     "duracion": "30-30 min",
     "anio": 2025,
@@ -2123,7 +2509,9 @@
     "disponible": true
   },
   {
+    "bggid": 375852,
     "nombre": "Welcome to Everdell",
+    "imagen": null,
     "jugadores": "1-4",
     "duracion": "30-30 min",
     "anio": 2022,
@@ -2134,7 +2522,9 @@
     "disponible": true
   },
   {
+    "bggid": 403441,
     "nombre": "Windmill Valley",
+    "imagen": null,
     "jugadores": "1-4",
     "duracion": "45-90 min",
     "anio": 2024,
@@ -2145,7 +2535,9 @@
     "disponible": true
   },
   {
+    "bggid": 266192,
     "nombre": "Wingspan",
+    "imagen": null,
     "jugadores": "1-5",
     "duracion": "40-70 min",
     "anio": 2019,
@@ -2156,7 +2548,9 @@
     "disponible": true
   },
   {
+    "bggid": 473508,
     "nombre": "Wingspan Pocket",
+    "imagen": null,
     "jugadores": "1-5",
     "duracion": "25-35 min",
     "anio": 2026,
@@ -2167,7 +2561,9 @@
     "disponible": true
   },
   {
+    "bggid": 422045,
     "nombre": "Witchdom",
+    "imagen": null,
     "jugadores": "1-5",
     "duracion": "30-60 min",
     "anio": 2024,
@@ -2178,7 +2574,9 @@
     "disponible": true
   },
   {
+    "bggid": 410201,
     "nombre": "Wyrmspan",
+    "imagen": null,
     "jugadores": "1-5",
     "duracion": "90-90 min",
     "anio": 2024,
@@ -2189,7 +2587,9 @@
     "disponible": true
   },
   {
+    "bggid": 371981,
     "nombre": "Yokai Sketch",
+    "imagen": null,
     "jugadores": "2-2",
     "duracion": "20-20 min",
     "anio": 2023,
