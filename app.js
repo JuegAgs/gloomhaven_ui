@@ -1,16 +1,16 @@
-$(document).ready(function() {
+$(document).ready(function () {
     // 1. Navegación interactiva entre Pestañas
-    $('.nav-link').click(function() {
+    $('.nav-link').click(function () {
         var target = $(this).data('target');
-        
-        $('.nav-link').removeClass('active');$(this).addClass('active');
-        
-        $('.section-panel').removeClass('active');$('#' + target).addClass('active');
+
+        $('.nav-link').removeClass('active'); $(this).addClass('active');
+
+        $('.section-panel').removeClass('active'); $('#' + target).addClass('active');
     });
 
     // 2. Motor de Búsqueda para la Ludoteca
-    $('#searchGame').on('keyup', function() {
-        var value = $(this).val().toLowerCase();$('#ludotecaContainer .game-card').filter(function() {
+    $('#searchGame').on('keyup', function () {
+        var value = $(this).val().toLowerCase(); $('#ludotecaContainer .game-card').filter(function () {
             var matchName = $(this).data('name').toLowerCase().indexOf(value) > -1;
             var matchMech = $(this).data('mechanic').toLowerCase().indexOf(value) > -1;
             $(this).toggle(matchName || matchMech);
@@ -18,7 +18,8 @@ $(document).ready(function() {
     });
 
     // 3. Acordeón para la sección Q/A
-    $('.qa-question').click(function() {$(this).next('.qa-answer').slideToggle(300);
+    $('.qa-question').click(function () {
+        $(this).next('.qa-answer').slideToggle(300);
     });
 
     // 4. Verificador dinámico de cumpleaños desde "cumpleanos.json"
@@ -33,7 +34,7 @@ $(document).ready(function() {
 
         // Leer el archivo JSON externo
         $.getJSON('./data/cumpleanos.json')
-            .done(function(cumpleanosComunidad) {
+            .done(function (cumpleanosComunidad) {
                 if (cumpleanosComunidad[fechaActual]) {
                     const festejados = cumpleanosComunidad[fechaActual].join(" y ");
                     bannerCumple.html(`🎉 ¡Muchas felicidades a ${festejados} de la comunidad por su cumpleaños! 🎂`);
@@ -42,7 +43,7 @@ $(document).ready(function() {
                     bannerCumple.html(`🎂 Hoy no tenemos cumpleañeros en la comunidad, ¡pero ven a pasar un gran rato! 🎲`);
                 }
             })
-            .fail(function() {
+            .fail(function () {
                 console.log("No se pudo cargar el archivo de cumpleaños.");
             });
     }
@@ -50,72 +51,63 @@ $(document).ready(function() {
     // Cargar ludoteca desde games.json
 
     $.getJSON('./data/games.json')
-        .done(function(juegos){
+    .done(function(juegos){
 
-            const container = $('#ludotecaContainer');
+        const container = $('#ludotecaContainer');
 
-            $('#gamesCount').text(
-                `🎲 ${juegos.length} juegos registrados`
-            );
+        $('#gamesCount').text(
+            `🎲 ${juegos.length} juegos registrados`
+        );
 
-            juegos.forEach(function(juego){
+        juegos.forEach(function(juego){
 
-                const tarjeta = `
+            container.append(`
+                <div class="game-card">
+                    <strong>${juego.nombre}</strong>
 
-                    <div class="game-card"
-                        data-name="${juego.nombre.toLowerCase()}"
-                        data-mechanic="${juego.busqueda.toLowerCase()}">
-
-                        <strong>${juego.nombre}</strong>
-
-                        <div class="game-meta">
-                            👥 Jugadores: ${juego.jugadores}
-                        </div>
-
-                        <div class="game-meta">
-                            ⏱️ Duración: ${juego.duracion}
-                        </div>
-
-                        <div class="game-meta">
-                            📅 Año: ${juego.anio}
-                        </div>
-
-                        <div class="game-meta">
-                            👤 Propietarios:
-                            ${juego.duenos.join(', ')}
-                        </div>
-
+                    <div class="game-meta">
+                        👥 Jugadores: ${juego.jugadores}
                     </div>
 
-                `;
+                    <div class="game-meta">
+                        ⏱️ Duración: ${juego.duracion}
+                    </div>
 
-                container.append(tarjeta);
+                    <div class="game-meta">
+                        📅 Año: ${juego.anio}
+                    </div>
 
-            });
-
-        })
-        .fail(function(){
-
-            console.error(
-                'No se pudo cargar games.json'
-            );
+                    <div class="game-meta">
+                        👤 Propietarios: ${juego.duenos.join(', ')}
+                    </div>
+                </div>
+            `);
 
         });
 
-// Cargar eventos desde eventos.json
+    })
+    .fail(function(){
 
-$.getJSON('./data/eventos.json')
+        console.error(
+            'No se pudo cargar games.json'
+        );
 
-    .done(function(eventos){
+    });
 
-        const containerEventos =
-            $('#eventosContainer');
+    // Cargar eventos desde eventos.json
 
-        eventos
-    .filter(evento => evento.activo)
-    .forEach(function(evento){
+    $.getJSON('./data/eventos.json')
 
-        const tarjetaEvento = `
+        .done(function (eventos) {
+
+            const containerEventos =
+                $('#eventosContainer');
+
+            eventos
+                .filter(evento => evento.activo)
+                .forEach(function (evento) {
+
+                    const tarjetaEvento = `
 
             <div class="event-item">
 
@@ -150,19 +142,19 @@ $.getJSON('./data/eventos.json')
 
         `;
 
-        containerEventos.append(
-            tarjetaEvento
-        );
+                    containerEventos.append(
+                        tarjetaEvento
+                    );
 
-    });
+                });
 
-    })
+        })
 
-    .fail(function(){
+        .fail(function () {
 
-        console.error(
-            'No se pudo cargar eventos.json'
-        );
+            console.error(
+                'No se pudo cargar eventos.json'
+            );
 
-    });
+        });
 });
