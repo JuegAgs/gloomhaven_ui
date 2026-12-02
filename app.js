@@ -113,6 +113,9 @@ $(document).ready(function () {
 
         .done(function (eventos) {
 
+            console.log("EVENTOS CARGADOS");
+            console.log(eventos);
+
             const containerEventos =
                 $('#eventosContainer');
 
