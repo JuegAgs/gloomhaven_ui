@@ -32,7 +32,7 @@ $(document).ready(function() {
         const fechaActual = `${mes}-${dia}`;
 
         // Leer el archivo JSON externo
-        $.getJSON('./cumpleanos.json')
+        $.getJSON('./data/cumpleanos.json')
             .done(function(cumpleanosComunidad) {
                 if (cumpleanosComunidad[fechaActual]) {
                     const festejados = cumpleanosComunidad[fechaActual].join(" y ");
@@ -49,7 +49,7 @@ $(document).ready(function() {
 
     // Cargar ludoteca desde games.json
 
-$.getJSON('./games.json')
+$.getJSON('./data/games.json')
     .done(function(juegos){
 
         const container = $('#ludotecaContainer');
@@ -86,7 +86,7 @@ $.getJSON('./games.json')
 
 // Cargar eventos desde eventos.json
 
-$.getJSON('./eventos.json')
+$.getJSON('./data/eventos.json')
 
     .done(function(eventos){
 
