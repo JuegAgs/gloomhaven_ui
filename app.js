@@ -83,3 +83,65 @@ $.getJSON('./games.json')
         console.error('No se pudo cargar games.json');
     });
 });
+
+// Cargar eventos desde eventos.json
+
+$.getJSON('./eventos.json')
+
+    .done(function(eventos){
+
+        const containerEventos =
+            $('#eventosContainer');
+
+        eventos.forEach(function(evento){
+
+            const tarjetaEvento = `
+
+                <div class="event-item">
+
+                    <h3>
+                        ${evento.titulo} - ${evento.tematica}
+                    </h3>
+
+                    <p class="event-date">
+                        Fecha: ${evento.fecha}
+                    </p>
+
+                    <p class="event-time">
+                        Horario: ${evento.horario}
+                    </p>
+
+                    <p>
+                        <strong>Aportación:</strong>
+                        ${evento.aportacion}
+                        (${evento.descripcion})
+                    </p>
+
+                    <a
+                        href="${evento.registro}"
+                        target="_blank"
+                        class="btn btn-register">
+
+                        Registrarme al Evento
+
+                    </a>
+
+                </div>
+
+            `;
+
+            containerEventos.append(
+                tarjetaEvento
+            );
+
+        });
+
+    })
+
+    .fail(function(){
+
+        console.error(
+            'No se pudo cargar eventos.json'
+        );
+
+    });

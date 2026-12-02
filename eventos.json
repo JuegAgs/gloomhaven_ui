@@ -1,0 +1,20 @@
+[
+    {
+        "titulo": "Reunión Oficial JuegAgs",
+        "tematica": "Juegos de Terror",
+        "fecha": "31 de Octubre, 2026",
+        "horario": "5:00 PM - 11:00 PM",
+        "aportacion": "$50 MXN",
+        "descripcion": "Se solicita comprobante en el registro",
+        "registro": "https://forms.gle/gZMdhSqHBSRwPYyf9"
+    },
+    {
+        "titulo": "Torneo con Causa",
+        "tematica": "Catan",
+        "fecha": "15 de Noviembre, 2026",
+        "horario": "10:00 AM - 6:00 PM",
+        "aportacion": "$100 MXN",
+        "descripcion": "Fondos destinados a becas escolares",
+        "registro": "https://forms.gle/xxxxx"
+    }
+]
