@@ -46,4 +46,40 @@ $(document).ready(function() {
                 console.log("No se pudo cargar el archivo de cumpleaños.");
             });
     }
+
+    // Cargar ludoteca desde games.json
+
+$.getJSON('./games.json')
+    .done(function(juegos){
+
+        const container = $('#ludotecaContainer');
+
+        juegos.forEach(function(juego){
+
+            const tarjeta = `
+                <div class="game-card"
+                     data-name="${juego.nombre.toLowerCase()}"
+                     data-mechanic="${juego.busqueda.toLowerCase()}">
+
+                    <strong>${juego.nombre}</strong>
+
+                    <div class="game-meta">
+                        Mecánicas: ${juego.mecanicas}
+                    </div>
+
+                    <div class="game-meta">
+                        <strong>Dueño:</strong> ${juego.dueno}
+                    </div>
+
+                </div>
+            `;
+
+            container.append(tarjeta);
+
+        });
+
+    })
+    .fail(function(){
+        console.error('No se pudo cargar games.json');
+    });
 });

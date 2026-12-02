@@ -1,0 +1,38 @@
+[
+    {
+        "nombre": "King of Tokyo Duel",
+        "mecanicas": "Selección de Dados, Cartas, Duelo",
+        "busqueda": "dados cartas duelo",
+        "dueno": "Paco"
+    },
+    {
+        "nombre": "Catan",
+        "mecanicas": "Comercio, Gestión de Recursos",
+        "busqueda": "comercio recursos construccion",
+        "dueno": "Silvia"
+    },
+    {
+        "nombre": "Carcassonne",
+        "mecanicas": "Colocación de Losetas, Puntuación",
+        "busqueda": "losetas control areas",
+        "dueno": "Isa"
+    },
+    {
+        "nombre": "SETI",
+        "mecanicas": "Ciencia Ficción Espacial, Eurogame",
+        "busqueda": "sci-fi eurogame gestion",
+        "dueno": "Paco"
+    },
+    {
+        "nombre": "Sushi Go Party!",
+        "mecanicas": "Card Drafting, Familiar",
+        "busqueda": "drafting cartas familiar",
+        "dueno": "Juan"
+    },
+    {
+        "nombre": "Dune: Imperium",
+        "mecanicas": "Colocación de Trabajadores, Deck-building",
+        "busqueda": "trabajadores deckbuilding gestion",
+        "dueno": "Victor"
+    }
+]
