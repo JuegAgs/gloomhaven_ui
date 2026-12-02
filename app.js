@@ -10,10 +10,13 @@ $(document).ready(function () {
 
     // 2. Motor de Búsqueda para la Ludoteca
     $('#searchGame').on('keyup', function () {
-        var value = $(this).val().toLowerCase(); $('#ludotecaContainer .game-card').filter(function () {
-            var matchName = $(this).data('name').toLowerCase().indexOf(value) > -1;
-            var matchMech = $(this).data('mechanic').toLowerCase().indexOf(value) > -1;
-            $(this).toggle(matchName || matchMech);
+    const value = $(this).val().toLowerCase();
+    $('#ludotecaContainer .game-card').each(function () {
+        const textoTarjeta =
+            $(this).text().toLowerCase();
+        $(this).toggle(
+            textoTarjeta.includes(value)
+            );
         });
     });
 
