@@ -37,18 +37,33 @@ $(document).ready(function () {
 
         // Leer el archivo JSON externo
         $.getJSON('./data/cumpleanos.json')
-            .done(function (cumpleanosComunidad) {
-                if (cumpleanosComunidad[fechaActual]) {
-                    const festejados = cumpleanosComunidad[fechaActual].join(" y ");
-                    bannerCumple.html(`🎉 ¡Muchas felicidades a ${festejados} de la comunidad por su cumpleaños! 🎂`);
-                    bannerCumple.show();
-                } else {
-                    bannerCumple.html(`🎂 Hoy no tenemos cumpleañeros en la comunidad, ¡pero ven a pasar un gran rato! 🎲`);
-                }
-            })
-            .fail(function () {
-                console.log("No se pudo cargar el archivo de cumpleaños.");
-            });
+        .done(function (cumpleanosComunidad) {
+            if (cumpleanosComunidad[fechaActual]) {
+                const festejados = new Intl.ListFormat('es-MX', {
+                    style: 'long',
+                    type: 'conjunction'
+                }).format(
+                    cumpleanosComunidad[fechaActual]
+                );
+                bannerCumple.html(
+                    `🎉🎉🎉 ¡Muchas felicidades a ${festejados} de la comunidad por su cumpleaños! 🎂🎂🎂`
+                );
+                bannerCumple.show();
+
+            } else {
+                bannerCumple.html(
+                    `🎂 Hoy no tenemos cumpleañeros en la comunidad, ¡pero ven a pasar un gran rato! 🎲`
+                );
+            }
+
+        })
+        .fail(function () {
+
+            console.error(
+                'No se pudo cargar el archivo de cumpleaños.'
+            );
+
+        });
     }
 
     // Cargar ludoteca desde games.json
